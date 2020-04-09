@@ -2,7 +2,7 @@
 * [Home](home)
 * [Setup](setup)
 * [Examples](examples)
-* [Community Resources](https://github.com/Merlin-san/UdonSharp/wiki/Community-Resources)
+* [Community Resources](community-resources)
 * [Configuration](configuration)
 * [FAQ](frequently-asked-questions)
 
@@ -12,4 +12,4 @@
 * Networking
 
 **Debugging**
-* [Runtime exception debugging](https://github.com/Merlin-san/UdonSharp/wiki/Setting-up-runtime-exception-debugging)
+* [Runtime exception debugging](setting-up-runtime-exception-debugging)
