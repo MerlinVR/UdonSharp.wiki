@@ -28,4 +28,4 @@ You will often find yourself with programs that can only be debugged in game. In
 
 Now once you have the client and editor setup, you just need to start your game and load into the world. Any errors that are thrown in your world will be output to your editor's console. This is an example of what the error will look like, you probably won't be getting the same error and it won't be in the same code file.
 
-<img src="https://i.imgur.com/MIMfWhH.png" width="85%" height="85%"/> 
+<img src="https://i.imgur.com/MIMfWhH.png" width="100%" height="100%"/> 
