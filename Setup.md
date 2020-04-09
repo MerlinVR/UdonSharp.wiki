@@ -19,6 +19,7 @@
 6. This will create a template script that's ready for you to start working on, open the script in your editor of choice and start programming
 
 **Asset explorer asset creation**
+
 Instead of creating assets from an UdonBehaviour you can also do the following:
 1. Right click in your project asset explorer
 2. Navigate to Create > U# script
