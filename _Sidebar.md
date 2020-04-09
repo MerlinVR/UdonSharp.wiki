@@ -11,4 +11,4 @@
 * Networking
 
 **Debugging**
-* [Setting up runtime exception debugging](https://github.com/Merlin-san/UdonSharp/wiki/Setting-up-runtime-exception-debugging)
+* [Runtime exception debugging](https://github.com/Merlin-san/UdonSharp/wiki/Setting-up-runtime-exception-debugging)
