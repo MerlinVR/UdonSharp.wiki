@@ -1,12 +1,12 @@
 ## Tutorials and info
 
-### はつぇさん  の ブログ
+### はつぇさんのブログ
 - [U# 入門 ①](https://hatuxes.hatenablog.jp/entry/2020/04/05/013310)
 - [U# 入門 ②](https://hatuxes.hatenablog.jp/entry/2020/04/05/013323)
 - [U# 入門 ③](https://hatuxes.hatenablog.jp/entry/2020/04/05/013336)
 - [U# 入門 おまけ](https://hatuxes.hatenablog.jp/entry/2020/04/05/013348)
 
-### やぎりさん  の ブログ
+### やぎりさんのブログ
 - [UdonSharp走り書きメモ.cs（執筆中、順次更新）](https://yagiri000.hatenablog.com/entry/2020/04/04/162312)
 
 ### Vowgan's Tutorial Videos
