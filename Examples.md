@@ -28,7 +28,7 @@ using UnityEngine;
 using UdonSharp;
 using VRC.SDKBase;
 
-public class PlayerManager : UdonSharpBehaviour
+public class PlayerSettings : UdonSharpBehaviour
 {
     VRCPlayerApi playerApi;
 
