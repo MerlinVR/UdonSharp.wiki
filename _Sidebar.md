@@ -11,5 +11,6 @@
 * [VRChat API](vrchat-api)
 * [Networking](networking)
 
-**Debugging**
+**Extra**
 * [Runtime exception debugging](setting-up-runtime-exception-debugging)
+* [Class Exposure Tree](class-exposure-tree)
