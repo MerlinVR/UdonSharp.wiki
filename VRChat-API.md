@@ -30,10 +30,10 @@
 | `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
 | `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
 | `Void` | ClearPlayerTags() | Clears the tags on the given player |
-| `Void` | SetRunSpeed(Single) | Sets the player run speed |
-| `Void` | SetWalkSpeed(Single) | Sets the players walk speed |
-| `Void` | SetJumpImpulse(Single) | Sets players jump impulse |
-| `Void` | SetGravityStrength | Sets the players gravity |
+| `Void` | SetRunSpeed(Float) | Sets the player run speed |
+| `Void` | SetWalkSpeed(Float) | Sets the players walk speed |
+| `Void` | SetJumpImpulse(Float) | Sets players jump impulse |
+| `Void` | SetGravityStrength(Float) | Sets the players gravity |
 | `Void`| GetRunSpeed() | Returns the current run speed value |
 | `Void`| GetWalkSpeed() | Returns the current walk speed value |
 | `Void`| GetJumpImpulse() | Returns the current jump impulse value |
