@@ -6,8 +6,8 @@
 # API
 * [VRChatPlayerApi](#vrchatplayerapi)
 * [Networking](#networking)
-* [TrackingData](#trackigdata)
-* [TrackingDataType](#trackigdatatype)
+* [TrackingData](#trackingdata)
+* [TrackingDataType](#trackingdatatype)
 
 ---
 
