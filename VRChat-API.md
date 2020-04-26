@@ -66,7 +66,7 @@
 | Type | Name | Summary |
 | --- | --- | --- |
 | `Vector3` | position | |
-| `Quaternion` | position | |
+| `Quaternion` | rotation| |
 
 ### TrackingDataType
 `VRC.SDKBase.TrackingDataType`
