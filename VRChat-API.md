@@ -62,14 +62,14 @@
 | `Void` | Destroy(gameObject) | Destroys the given gameObject |
 
 ### TrackingData
-`VRC.SDKBase.TrackingData`
+`VRC.SDKBase.VRCPlayerApi.TrackingData`
 | Type | Name | Summary |
 | --- | --- | --- |
 | `Vector3` | position | |
 | `Quaternion` | rotation| |
 
 ### TrackingDataType
-`VRC.SDKBase.TrackingDataType`
+`VRC.SDKBase.VRCPlayerApi.TrackingDataType`
 | Type | Name | Summary |
 | --- | --- | --- |
 | `Enum` | Head | |
