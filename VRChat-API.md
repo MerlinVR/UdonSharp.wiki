@@ -4,8 +4,10 @@
 -->
 
 # API
-* [VRChatPlayerAPI](#vrchatplayerapi)
+* [VRChatPlayerApi](#vrchatplayerapi)
 * [Networking](#networking)
+* [TrackingData](#trackigdata)
+* [TrackingDataType](#trackigdatatype)
 
 ---
 
@@ -58,3 +60,18 @@
 | `Void` | SetOwner(VRCPlayerApi, gameObject) | Sets the provided player as the owner of the object |
 | `Boolean` | IsObjectReady(gameObject) | Returns if the gameObject is ready |
 | `Void` | Destroy(gameObject) | Destroys the given gameObject |
+
+### TrackingData
+`VRC.SDKBase.TrackingData`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Vector3` | position | |
+| `Quaternion` | position | |
+
+### TrackingDataType
+`VRC.SDKBase.TrackingDataType`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Enum` | Head | |
+| `Enum` | LeftHand | |
+| `Enum` | RightHand | |
