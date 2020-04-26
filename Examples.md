@@ -5,6 +5,7 @@
 
 * [Spinning Cube](#spinning-cube)
 * [Player Settings](#player-settings)
+* [Interact](#interact)
 
 ---
 
@@ -45,6 +46,21 @@ public class PlayerSettings : UdonSharpBehaviour
         playerApi.SetWalkSpeed(walkSpeed);
         playerApi.SetRunSpeed(runSpeed);
         playerApi.SetGravityStrength(gravityStrengh);
+    }
+}
+```
+
+
+### Interact
+```cs
+using UnityEngine;
+using UdonSharp;
+
+public class ClickMe: UdonSharpBehaviour
+{
+    public override void Interact()
+    {
+        gameObject.SetActive(false);
     }
 }
 ```
