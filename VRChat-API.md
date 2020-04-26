@@ -46,5 +46,15 @@
 | `Vector3` | GetPosition() | Returns the player position |
 | `Quaternion` | GetRotation() | Returns the player rotation |
 
-
 ### Networking
+`VRC.SDKBase.Networking`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Boolean` | isMaster | Returns if the local player is the instance master |
+| `VRCPlayerApi` | LocalPlayer | Returns the current player |
+| `Boolean` | IsOwner(VRCPlayerApi, gameObject) | Returns if the given player is the owner over the GameObject |
+| `Boolean` | IsOwner(gameObject) | Returns if the local player is the owner of the gameObject |
+| `VRCPlayerApi` | GetOwner(gameObject) | Returns the over of the given gameObject |
+| `Void` | SetOwner(VRCPlayerApi, gameObject) | Sets the provided player as the owner of the object |
+| `Boolean` | IsObjectReady(gameObject) | Returns if the gameObject is ready |
+| `Void` | Destroy(gameObject) | Destroys the given gameObject |
