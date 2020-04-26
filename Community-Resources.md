@@ -22,6 +22,9 @@ These videos start with the graph in the first half and cover U# in the second h
 This is a web tool that lets you search what functions are available to Udon
 https://7colou.red/UdonExternSearch/
 
+### GoToFinal's Udon utilities
+https://github.com/GotoFinal/GotoUdon Unity tool for easier testing of udon, you can spawn players in unity play mode. Also allows for quick upload of world and launching multiple predefined vrchat profiles to that world with 1 button. 
+
 ### Phasedragon's Input table
 
 This lists all of the inputs that VRChat currently binds and how they work with each VR controller. Inputs that return true or false can be read using `Input.GetButton()` with the listed name for the input. Inputs that return somewhere in the range -1 to 1 or 0 to 1 can be read using `Input.GetAxis()` or `Input.GetAxisRaw()`
