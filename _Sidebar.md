@@ -9,7 +9,6 @@
 **Documentation**
 * UdonSharp API
 * [VRChat API](vrchat-api)
-* [Networking](networking)
 
 **Extra**
 * [Runtime exception debugging](setting-up-runtime-exception-debugging)
