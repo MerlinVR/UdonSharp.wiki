@@ -7,7 +7,7 @@
 * [FAQ](frequently-asked-questions)
 
 **Documentation**
-* UdonSharp API
+* [UdonSharp API](udonsharp-api)
 * [VRChat API](vrchat-api)
 
 **Extra**
