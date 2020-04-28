@@ -4,50 +4,15 @@
 -->
 
 # API
-* [VRChatPlayerApi](#vrchatplayerapi)
 * [Networking](#networking)
+* [SpawnOrientation](#spawnorientation)
 * [TrackingData](#trackingdata)
 * [TrackingDataType](#trackingdatatype)
+* [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
 
-### VRChatPlayerApi
-`VRC.SDKBase.VRCPlayerApi`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Boolean` | isLocal | Returns if the given player is the local or remote |
-| `String` | displayName | Returns the players display name |
-| `Boolean` | isMaster | Returns if the player is the instance Master |
-| `Int32` | playerId | Returns the players instance id |
-| `Boolean` | isPlayerGrounded() | Returns if the player is on the ground or not |
-| `Int32` | GetPlayerId(VRCPlayerApi) | Returns the players instance id |
-| `VRCPlayerApi` | GetPlayerById(Int32) | Returns the player with the given id |
-| `Boolean` | isOwner(GameObject) | Shows if  you're the owner of a gameObject with a UdonBehaviour on it |
-| `TrackingData` | GetTrackingData(TrackingDataType) | Returns the tracking data for the specified type |
-| `Vector3` | GetBonePosition(HumanBodyBones) | Return position data for the given bone |
-| `Quaternion` | GetBoneRotation(HumanBodyBones) | Return rotation data for the given bone |
-| `Void` | TeleportTo(Vector3, Quaternion) | Teleports the player to the position with rotation |
-| `Void` | TeleportTo(Vector3, Quaternion, SpawnOrientation) | Teleports the player to the position, rotation, and the spawn orientation |
-| `Void` | TeleportTo(Vector3, Quaternion, SpawnOrientation, lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
-| `Void` | EnablePickup(Boolean) | Set if the player can use pickups or not (*Need Testing*) |
-| `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
-| `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
-| `Void` | ClearPlayerTags() | Clears the tags on the given player |
-| `Void` | SetRunSpeed(Float) | Sets the player run speed |
-| `Void` | SetWalkSpeed(Float) | Sets the players walk speed |
-| `Void` | SetJumpImpulse(Float) | Sets players jump impulse |
-| `Void` | SetGravityStrength(Float) | Sets the players gravity |
-| `Void`| GetRunSpeed() | Returns the current run speed value |
-| `Void`| GetWalkSpeed() | Returns the current walk speed value |
-| `Void`| GetJumpImpulse() | Returns the current jump impulse value |
-| `Void`| GetGravityStrength() | Returns the current gravity value |
-| `Boolean` | isUserInVR() | Returns if the current user is in VR |
-| `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
-| `Void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
-| `Void` | SetVelocity(Vector3) | Sets the players velocity |
-| `Vector3` | GetVelocity() | Returns the player velocity |
-| `Vector3` | GetPosition() | Returns the player position |
-| `Quaternion` | GetRotation() | Returns the player rotation |
+
 
 ### Networking
 `VRC.SDKBase.Networking`
@@ -76,3 +41,49 @@
 | `Enum` | Head | |
 | `Enum` | LeftHand | |
 | `Enum` | RightHand | |
+
+### SpawnOrientation
+`VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Enum` | Default  | |
+| `Enum` | AlignPlayerWithSpawnPoint | |
+| `Enum` | AlignRoomWithSpawnPoint | |
+
+### VRChatPlayerApi
+`VRC.SDKBase.VRCPlayerApi`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Boolean` | isLocal | Returns if the given player is the local or remote |
+| `String` | displayName | Returns the players display name |
+| `Boolean` | isMaster | Returns if the player is the instance Master |
+| `Int32` | playerId | Returns the players instance id |
+| `Boolean` | isPlayerGrounded() | Returns if the player is on the ground or not |
+| `Int32` | GetPlayerId(VRCPlayerApi) | Returns the players instance id |
+| `VRCPlayerApi` | GetPlayerById(Int32) | Returns the player with the given id |
+| `Boolean` | isOwner(GameObject) | Shows if  you're the owner of a gameObject with a UdonBehaviour on it |
+| `TrackingData` | GetTrackingData([TrackingDataType](#trackingdatatype)) | Returns the tracking data for the specified type |
+| `Vector3` | GetBonePosition(HumanBodyBones) | Return position data for the given bone |
+| `Quaternion` | GetBoneRotation(HumanBodyBones) | Return rotation data for the given bone |
+| `Void` | TeleportTo(Vector3, Quaternion) | Teleports the player to the position with rotation |
+| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation)) | Teleports the player to the position, rotation, and the spawn orientation |
+| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation), lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
+| `Void` | EnablePickup(Boolean) | Set if the player can use pickups or not (*Need Testing*) |
+| `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
+| `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
+| `Void` | ClearPlayerTags() | Clears the tags on the given player |
+| `Void` | SetRunSpeed(Float) | Sets the player run speed |
+| `Void` | SetWalkSpeed(Float) | Sets the players walk speed |
+| `Void` | SetJumpImpulse(Float) | Sets players jump impulse |
+| `Void` | SetGravityStrength(Float) | Sets the players gravity |
+| `Void`| GetRunSpeed() | Returns the current run speed value |
+| `Void`| GetWalkSpeed() | Returns the current walk speed value |
+| `Void`| GetJumpImpulse() | Returns the current jump impulse value |
+| `Void`| GetGravityStrength() | Returns the current gravity value |
+| `Boolean` | isUserInVR() | Returns if the current user is in VR |
+| `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
+| `Void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
+| `Void` | SetVelocity(Vector3) | Sets the players velocity |
+| `Vector3` | GetVelocity() | Returns the player velocity |
+| `Vector3` | GetPosition() | Returns the player position |
+| `Quaternion` | GetRotation() | Returns the player rotation |
