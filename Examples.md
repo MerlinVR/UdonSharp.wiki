@@ -6,6 +6,7 @@
 * [Spinning Cube](#spinning-cube)
 * [Player Settings](#player-settings)
 * [Interact](#interact)
+* [Teleport Player](#teleport-player)
 
 ---
 
@@ -61,6 +62,26 @@ public class ClickMe: UdonSharpBehaviour
     public override void Interact()
     {
         gameObject.SetActive(false);
+    }
+}
+```
+
+### Teleport Player
+```cs
+using UdonSharp;
+using UnityEngine;
+using VRC.SDKBase;
+
+public class TeleportPlayer : UdonSharpBehaviour
+{
+    [SerializeField] Transform targetPosition;
+
+    public override void Interact()
+    {
+        Networking.LocalPlayer.TeleportTo(targetPosition.position, 
+                                          targetPosition.rotation, 
+                                          VRC_SceneDescriptor.SpawnOrientation.Default, 
+                                          false);
     }
 }
 ```
