@@ -64,7 +64,7 @@
 | `Quaternion` | GetBoneRotation(HumanBodyBones) | Return rotation data for the given bone |
 | `Void` | TeleportTo(Vector3, Quaternion) | Teleports the player to the position with rotation |
 | `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation)) | Teleports the player to the position, rotation, and the spawn orientation |
-| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation), lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
+| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation), Boolean lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
 | `Void` | EnablePickup(Boolean) | Set if the player can use pickups or not (*Need Testing*) |
 | `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
 | `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
