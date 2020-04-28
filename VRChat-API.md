@@ -11,9 +11,6 @@
 * [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
-
-
-
 ### Networking
 `VRC.SDKBase.Networking`
 | Type | Name | Summary |
@@ -26,6 +23,14 @@
 | `Void` | SetOwner(VRCPlayerApi, gameObject) | Sets the provided player as the owner of the object |
 | `Boolean` | IsObjectReady(gameObject) | Returns if the gameObject is ready |
 | `Void` | Destroy(gameObject) | Destroys the given gameObject |
+
+### SpawnOrientation
+`VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Enum` | Default  | |
+| `Enum` | AlignPlayerWithSpawnPoint | |
+| `Enum` | AlignRoomWithSpawnPoint | |
 
 ### TrackingData
 `VRC.SDKBase.VRCPlayerApi.TrackingData`
@@ -41,14 +46,6 @@
 | `Enum` | Head | |
 | `Enum` | LeftHand | |
 | `Enum` | RightHand | |
-
-### SpawnOrientation
-`VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Enum` | Default  | |
-| `Enum` | AlignPlayerWithSpawnPoint | |
-| `Enum` | AlignRoomWithSpawnPoint | |
 
 ### VRChatPlayerApi
 `VRC.SDKBase.VRCPlayerApi`
