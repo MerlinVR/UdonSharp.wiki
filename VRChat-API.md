@@ -17,12 +17,12 @@
 | --- | --- | --- |
 | `Boolean` | isMaster | Returns if the local player is the instance master |
 | `VRCPlayerApi` | LocalPlayer | Returns the current player |
-| `Boolean` | IsOwner(VRCPlayerApi, gameObject) | Returns if the given player is the owner over the GameObject |
-| `Boolean` | IsOwner(gameObject) | Returns if the local player is the owner of the gameObject |
+| `Boolean` | IsOwner([VRCPlayerApi](#vrcplayerapi), [gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Returns if the given player is the owner over the GameObject |
+| `Boolean` | IsOwner([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Returns if the local player is the owner of the gameObject |
 | `VRCPlayerApi` | GetOwner(gameObject) | Returns the over of the given gameObject |
-| `Void` | SetOwner(VRCPlayerApi, gameObject) | Sets the provided player as the owner of the object |
-| `Boolean` | IsObjectReady(gameObject) | Returns if the gameObject is ready |
-| `Void` | Destroy(gameObject) | Destroys the given gameObject |
+| `Void` | SetOwner([VRCPlayerApi](#vrcplayerapi), [gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Sets the provided player as the owner of the object |
+| `Boolean` | IsObjectReady([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Returns if the gameObject is ready |
+| `Void` | Destroy([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Destroys the given gameObject |
 
 ### SpawnOrientation
 `VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
@@ -58,13 +58,13 @@
 | `Boolean` | isPlayerGrounded() | Returns if the player is on the ground or not |
 | `Int32` | GetPlayerId(VRCPlayerApi) | Returns the players instance id |
 | `VRCPlayerApi` | GetPlayerById(Int32) | Returns the player with the given id |
-| `Boolean` | isOwner(GameObject) | Shows if  you're the owner of a gameObject with a UdonBehaviour on it |
+| `Boolean` | isOwner([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Shows if  you're the owner of a gameObject with a UdonBehaviour on it |
 | `TrackingData` | GetTrackingData([TrackingDataType](#trackingdatatype)) | Returns the tracking data for the specified type |
-| `Vector3` | GetBonePosition(HumanBodyBones) | Return position data for the given bone |
-| `Quaternion` | GetBoneRotation(HumanBodyBones) | Return rotation data for the given bone |
-| `Void` | TeleportTo(Vector3, Quaternion) | Teleports the player to the position with rotation |
-| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation)) | Teleports the player to the position, rotation, and the spawn orientation |
-| `Void` | TeleportTo(Vector3, Quaternion, [SpawnOrientation](#spawnorientation), Boolean lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
+| `Vector3` | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/HumanBodyBones.html)) | Return position data for the given bone |
+| `Quaternion` | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/HumanBodyBones.html)) | Return rotation data for the given bone |
+| `Void` | TeleportTo([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html), [Quaternion](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Quaternion.html)) | Teleports the player to the position with rotation |
+| `Void` | TeleportTo([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html), [Quaternion](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Quaternion.html), [SpawnOrientation](#spawnorientation)) | Teleports the player to the position, rotation, and the spawn orientation |
+| `Void` | TeleportTo([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html), [Quaternion](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Quaternion.html), [SpawnOrientation](#spawnorientation), Boolean lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
 | `Void` | EnablePickup(Boolean) | Set if the player can use pickups or not (*Need Testing*) |
 | `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
 | `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
@@ -80,7 +80,7 @@
 | `Boolean` | isUserInVR() | Returns if the current user is in VR |
 | `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
 | `Void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
-| `Void` | SetVelocity(Vector3) | Sets the players velocity |
+| `Void` | SetVelocity([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html)) | Sets the players velocity |
 | `Vector3` | GetVelocity() | Returns the player velocity |
 | `Vector3` | GetPosition() | Returns the player position |
 | `Quaternion` | GetRotation() | Returns the player rotation |
