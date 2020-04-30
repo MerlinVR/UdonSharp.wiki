@@ -16,4 +16,4 @@ No, you can not access the players camera. You can however get the head position
 
 See [VRCPlayerApi.GetTrackingData](https://github.com/Merlin-san/UdonSharp/wiki/vrchat-api#vrchatplayerapi)
  
-`Vector3 headPos = Networking.LocalPlayer.GetTrackingData(VRC.SDKBase.VRCPlayerApi.TrackingData.Head).position`
+`Vector3 headPos = localPlayer.GetTrackingData(TrackingData.Head).position`
