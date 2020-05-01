@@ -7,8 +7,8 @@
 * [FAQ](frequently-asked-questions)
 
 **Documentation**
-* [UdonSharp API](udonsharp-api)
 * [VRChat API](vrchat-api)
+* [Events](events)
 
 **Extra**
 * [Runtime exception debugging](setting-up-runtime-exception-debugging)
