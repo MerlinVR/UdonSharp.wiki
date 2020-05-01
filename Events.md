@@ -1,6 +1,16 @@
 * [Unity Events](#unity-events)
 * [Udon Events](#udon-events)
 
+# Unity Events
+These are the method stubs available for Unity events.
+ - [Unity MonoBehaviour Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
+
+| Name |
+| --- |
+|FixedUpdate|
+|LateUpdate|
+|OnAnimatorIK|
+|OnAnimatorMove|
 
 # Udon Events
 These are the method stubs you can override via `UdonSharpBehaviour`.
