@@ -5,12 +5,22 @@
 These are the method stubs available for Unity events.
  - [Unity MonoBehaviour Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
 
-| Name |
-| --- |
-|FixedUpdate|
-|LateUpdate|
-|OnAnimatorIK|
-|OnAnimatorMove|
+| Events | | |
+| --- | --- | --- |
+| FixedUpdate | OnJointBreak | OnRenderImage |
+| LateUpdate | OnJointBreak2D | OnRenderObject |
+| OnAnimatorIK | OnMouseDown | OnTransformChildrenChanged |
+| OnAnimatorMove | OnMouseDrag | OnTransformParentChanged |
+| OnCollisionEnter | OnMouseEnter | OnTriggerEnter |
+| OnCollisionEnter2D | OnMouseExit | OnTriggerEnter2D |
+| OnCollisionExit | OnMouseOver | OnTriggerExit |
+| OnCollisionExit2D | OnMouseUp | OnTriggerExit2D |
+| OnCollisionStay | OnMouseUpAsButton | OnTriggerStay |
+| OnCollisionStay2D | OnParticleCollision | OnTriggerStay2D |
+| OnControllerColliderHit | OnParticleTrigger | OnWillRenderObject |
+| OnDestroy | OnPostRender | Start |
+| OnDisable | OnPreCull | Update |
+| OnEnable | OnPreRender | |
 
 # Udon Events
 These are the method stubs you can override via `UdonSharpBehaviour`.
