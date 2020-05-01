@@ -12,7 +12,7 @@ public override void <method>() {}
 
 | Name | |
 | --- | --- |
-|Interact|Fired when a user interacts with the object|
+|Interact|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
 |OnDrop|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |OnOwnershipTransferred|Fired every time a UdonBehaviour changes owner|
 |OnPickup|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
