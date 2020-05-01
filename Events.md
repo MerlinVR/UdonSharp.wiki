@@ -1,0 +1,31 @@
+* [Unity Events](#unity-events)
+* [Udon Events](#udon-events)
+
+
+# Udon Events
+These are the method stubs you can override via `UdonSharpBehaviour`.
+ - [VRChat Event Documentation](https://docs.vrchat.com/docs/event-nodes)
+
+```cs
+public override void <method>() {}
+```
+
+| Name | |
+| --- | --- |
+|Interact|Fired when a user interacts with the object|
+|OnDrop|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|OnOwnershipTransferred|Fired every time a UdonBehaviour changes owner|
+|OnPickup|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|OnPickupUseDown|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|OnPickupUseUp|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
+|OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
+|OnSpawn|Fired when a object is spawned via network instantiation|
+|OnStationEntered|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|OnStationExited|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|OnVideoEnd|*No video player support yet*|
+|OnVideoPause|*No video player support yet*|
+|OnVideoPlay|*No video player support yet*|
+|OnVideoStart|*No video player support yet*|
+|OnPreSerialization|Fired before sending network data|
+|OnDeserialization|Fired when network data is received|
