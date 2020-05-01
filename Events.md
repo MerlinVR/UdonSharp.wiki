@@ -5,7 +5,7 @@
 These are the method stubs available for Unity events.
  - [Unity MonoBehaviour Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
 
-| Events | | |
+|  | Events | |
 | --- | --- | --- |
 | FixedUpdate | OnJointBreak | OnRenderImage |
 | LateUpdate | OnJointBreak2D | OnRenderObject |
