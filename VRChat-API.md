@@ -4,6 +4,7 @@
 -->
 
 # API
+* [NetworkEventTarget](#networkeventtarget)
 * [Networking](#networking)
 * [SpawnOrientation](#spawnorientation)
 * [TrackingData](#trackingdata)
@@ -12,6 +13,14 @@
 * [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
+### NetworkEventTarget
+`VRC.Udon.Common.Interfaces.NetworkEventTarget`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Enum` | All  | Everyone in the instance |
+| `Enum` | Owner | Owner of the gameObject |
+
+
 ### Networking
 `VRC.SDKBase.Networking`
 | Type | Name | Summary |
