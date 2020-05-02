@@ -7,6 +7,7 @@
 * [Player Settings](#player-settings)
 * [Interact](#interact)
 * [Teleport Player](#teleport-player)
+* [UdonSharp & UdonBehaviour](#udonsharp--udonbehaviour)
 
 ---
 
@@ -82,6 +83,57 @@ public class TeleportPlayer : UdonSharpBehaviour
                                           targetPosition.rotation, 
                                           VRC_SceneDescriptor.SpawnOrientation.Default, 
                                           false);
+    }
+}
+```
+
+### UdonSharp & UdonBehaviour
+### UdonSharp & UdonBehaviour
+```cs
+using UdonSharp;
+using UnityEngine;
+using VRC.SDKBase;
+using VRC.Udon.Common.Interfaces;
+
+namespace UdonSharpExample
+{
+    public class Example : UdonSharpBehaviour
+    {
+        // UdonSharpBehaviour Class (Affects the Inspector)
+        [SerializeField] AnotherExample anotherExample;
+
+        void Start()
+        {
+            // Same as: anotherExample.GetProgramVariable("publicBoolean");
+            if(anotherExample.publicBoolean)
+            {
+                // Same as: anotherExample.SendCustomEvent("RunMethod");
+                anotherExample.RunMethod();
+            }
+        }
+
+        public override void Interact()
+        {
+            // Same as: SendCustomEvent("DoStuff");
+            DoStuff();
+        }
+
+        public void DoStuff()
+        {
+            // This will be sent to all clients and run locally on each one (including the one sending)
+            SendCustomNetworkEvent(NetworkEventTarget.All, "NetworkEventStuff");
+        }
+
+        public void NetworkEventStuff()
+        {
+            // Same as: anotherExample.SetProgramVariable("publicBoolean", false);
+            anotherExample.publicBoolean = false;
+
+            // Same as: anotherExample.SendCustomEvent("RunMethod");
+            anotherExample.RunMethod();
+
+            anotherExample.SendCustomNetworkEvent(NetworkEventTarget.Owner, "DoOwnerStuff");
+        }
     }
 }
 ```
