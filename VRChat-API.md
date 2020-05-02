@@ -8,6 +8,7 @@
 * [SpawnOrientation](#spawnorientation)
 * [TrackingData](#trackingdata)
 * [TrackingDataType](#trackingdatatype)
+* [UdonBehaviour](#udonbehaviour)
 * [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
@@ -46,6 +47,12 @@
 | `Enum` | Head | |
 | `Enum` | LeftHand | |
 | `Enum` | RightHand | |
+
+### UdonBehaviour
+| Type | Name | Summary |
+| --- | --- | --- |
+| `void` | SendCustomEvent(String) | |
+| `void` | SetProgramVariable(String, Variable) | |
 
 ### VRChatPlayerApi
 `VRC.SDKBase.VRCPlayerApi`
