@@ -49,6 +49,13 @@
 | `Enum` | RightHand | |
 
 ### UdonBehaviour
+A UdonBehaviour can be fetched with GetComponent.<br>
+Currently *do not* support `GetComponent<T>()`
+```cs
+UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
+```
+See [UdonSharp API](https://github.com/Merlin-san/UdonSharp/wiki/udonsharp-api) on how to work with UdonBehaviours the UdonSharp way.
+
 | Type | Name | Summary |
 | --- | --- | --- |
 | `void` | SendCustomEvent(String method) | Runs a public method on the behaviour |
