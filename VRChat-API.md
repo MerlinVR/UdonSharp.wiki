@@ -2,9 +2,6 @@
 ### <Title>
 <Text/Code>
 -->
-## Attributes
-* [UdonSynced](#udonsynced)
-
 ## API
 * [NetworkEventTarget](#networkeventtarget)
 * [Networking](#networking)
@@ -15,11 +12,6 @@
 * [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
-## Attributes
-### UdonSynced
-`[UdonSynced]`
-<!-- TODO -->
-
 ## API
 
 ### NetworkEventTarget
