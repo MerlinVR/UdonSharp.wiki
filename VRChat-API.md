@@ -2,8 +2,10 @@
 ### <Title>
 <Text/Code>
 -->
+## Attributes
+* [UdonSynced](#udonsynced)
 
-# API
+## API
 * [NetworkEventTarget](#networkeventtarget)
 * [Networking](#networking)
 * [SpawnOrientation](#spawnorientation)
@@ -13,6 +15,13 @@
 * [VRChatPlayerApi](#vrchatplayerapi)
 
 ---
+## Attributes
+### UdonSynced
+`[UdonSynced]`
+<!-- TODO -->
+
+## API
+
 ### NetworkEventTarget
 `VRC.Udon.Common.Interfaces.NetworkEventTarget`
 | Type | Name | Summary |
