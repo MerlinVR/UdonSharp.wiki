@@ -88,7 +88,6 @@ public class TeleportPlayer : UdonSharpBehaviour
 ```
 
 ### UdonSharp & UdonBehaviour
-### UdonSharp & UdonBehaviour
 ```cs
 using UdonSharp;
 using UnityEngine;
@@ -112,6 +111,7 @@ namespace UdonSharpExample
             }
         }
 
+        // VRChat Event
         public override void Interact()
         {
             // Same as: SendCustomEvent("DoStuff");
