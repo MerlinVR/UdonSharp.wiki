@@ -88,6 +88,7 @@ public class TeleportPlayer : UdonSharpBehaviour
 ```
 
 ### UdonSharp & UdonBehaviour
+This is a example to show you how other UdonSharpBehaviours interact with each other.
 ```cs
 using UdonSharp;
 using UnityEngine;
