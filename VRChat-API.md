@@ -54,7 +54,7 @@ Currently *do not* support `GetComponent<T>()`
 ```cs
 UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 ```
-See [UdonSharp API](https://github.com/Merlin-san/UdonSharp/wiki/udonsharp-api) on how to work with UdonBehaviours the UdonSharp way.
+See [UdonSharp](https://github.com/Merlin-san/UdonSharp/wiki/udonsharp) on how to work with UdonBehaviours the UdonSharp way.
 
 | Type | Name | Summary |
 | --- | --- | --- |
