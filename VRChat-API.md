@@ -63,12 +63,11 @@ Currently *do not* support `GetComponent<T>()`
 ```cs
 UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 ```
-See [UdonSharp](https://github.com/Merlin-san/UdonSharp/wiki/udonsharp) on how to work with UdonBehaviours the UdonSharp way.
 
 | Type | Name | Summary |
 | --- | --- | --- |
 | `void` | SendCustomEvent(String method) | Runs a public method on the behaviour |
-| `void` | SendCustomNetworkEvent([NetworkEventTarget](), String method) | Runs a public method over the network |
+| `void` | SendCustomNetworkEvent([NetworkEventTarget](#networkeventtarget), String method) | Runs a public method over the network |
 | `var` | GetProgramVariable(String key) | Get a variable from the behaviour |
 | `void` | SetProgramVariable(String key, Var value) | Sets a variable on the behaviour |
 
