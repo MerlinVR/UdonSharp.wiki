@@ -50,9 +50,11 @@
 
 ### UdonBehaviour
 | Type | Name | Summary |
-| --- | --- | --- |
-| `void` | SendCustomEvent(String) | |
-| `void` | SetProgramVariable(String, Variable) | |
+| --- | --- | --- |
+| `void` | SendCustomEvent(String method) | Runs a public method on the behaviour |
+| `void` | SendCustomNetworkEvent([NetworkEventTarget](), String method) | Runs a public method over the network |
+| `var` | GetProgramVariable(String key) | Get a variable from the behaviour |
+| `void` | SetProgramVariable(String key, Var value) | Sets a variable on the behaviour |
 
 ### VRChatPlayerApi
 `VRC.SDKBase.VRCPlayerApi`
