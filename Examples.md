@@ -7,7 +7,7 @@
 * [Player Settings](#player-settings)
 * [Interact](#interact)
 * [Teleport Player](#teleport-player)
-* [UdonSharp & UdonBehaviour Class Example](#udonsharp--udonbehaviour-class-example)
+* [UdonSharp Class Example](#udonsharp-class-example)
 
 ---
 
@@ -87,7 +87,7 @@ public class TeleportPlayer : UdonSharpBehaviour
 }
 ```
 
-### UdonSharp & UdonBehaviour Class Example
+### UdonSharp Class Example
 This is a example class for UdonSharp and how it communicates with other UdonSharp behaviours.
 ```cs
 using UdonSharp;
