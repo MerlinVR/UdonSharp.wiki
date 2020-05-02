@@ -7,6 +7,7 @@
 * [FAQ](frequently-asked-questions)
 
 **Documentation**
+* [UdonSharp](udonsharp)
 * [VRChat API](vrchat-api)
 * [Events](events)
 
