@@ -2,7 +2,7 @@
 
 ---
 
-### Attributes
+# Attributes
 All supported attributes in UdonSharp
 |Attribute|
 | --- |
@@ -12,4 +12,18 @@ All supported attributes in UdonSharp
 |[SerializeField](https://docs.unity3d.com/ScriptReference/SerializeField.html)|
 |[Space](https://docs.unity3d.com/ScriptReference/SpaceAttribute.html)|
 |[Tooltip](https://docs.unity3d.com/ScriptReference/TooltipAttribute.html)|
-|[UdonSynced](https://github.com/Merlin-san/UdonSharp/wiki/VRChat-API#udonsynced)
+|[UdonSynced](#udonsynced)
+
+
+## UdonSynced
+`[UdonSynced]` / `[UdonSynced(UdonSyncMode)]`
+
+### UdonSyncMode
+`UdonSharp.UdonSyncMode`
+
+| Name | Summary |
+| --- | --- |
+| NotSynced | |
+| None | No interpolation |
+| Linear | Lerp |
+| Smooth | *Some kind of smoothed syncing* |
