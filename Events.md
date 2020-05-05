@@ -25,6 +25,7 @@ These are the method stubs available for Unity events.
 # Udon Events
 These are the method stubs you can override via `UdonSharpBehaviour`.
  - [VRChat Event Documentation](https://docs.vrchat.com/docs/event-nodes)
+These methods **have** to be public
 
 ```cs
 public override void <method>() {}
