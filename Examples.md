@@ -51,7 +51,7 @@ public class PlayerModSettings : UdonSharpBehaviour
     }
 }
 ```
-
+A more advanced example is located in the [examples folder of UdonSharp](https://github.com/Merlin-san/UdonSharp/blob/master/Assets/UdonSharp/Examples/Utilities/PlayerModSetter.cs).
 
 ### Interact
 ```cs
@@ -88,7 +88,7 @@ public class TeleportPlayer : UdonSharpBehaviour
 ```
 
 ### UdonSharp Script Example
-This is a example class for UdonSharp and how it communicates with other UdonSharp behaviours.
+This is an example class for UdonSharp and how it communicates with other UdonSharp behaviours.
 ```cs
 using UdonSharp;
 using UnityEngine;
