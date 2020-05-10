@@ -31,7 +31,7 @@ using UnityEngine;
 using UdonSharp;
 using VRC.SDKBase;
 
-public class PlayerSettings : UdonSharpBehaviour
+public class PlayerModSettings : UdonSharpBehaviour
 {
     VRCPlayerApi playerApi;
 
