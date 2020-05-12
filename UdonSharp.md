@@ -12,6 +12,9 @@ All supported attributes in UdonSharp
 |[SerializeField](https://docs.unity3d.com/ScriptReference/SerializeField.html)|
 |[Space](https://docs.unity3d.com/ScriptReference/SpaceAttribute.html)|
 |[Tooltip](https://docs.unity3d.com/ScriptReference/TooltipAttribute.html)|
+|[ColorUsage](https://docs.unity3d.com/ScriptReference/ColorUsageAttribute.html)|
+|[GradientUsage](https://docs.unity3d.com/ScriptReference/GradientUsageAttribute.html)|
+|[TextArea](https://docs.unity3d.com/ScriptReference/TextAreaAttribute.html)|
 |[UdonSynced](#udonsynced)
 
 
