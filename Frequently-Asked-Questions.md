@@ -10,10 +10,10 @@
 ---
 
 ### Does UdonSharp support X feature?
-If Udon support it, then so does UdonSharp.
+If Udon supports it, then so does UdonSharp.
 
 ### Can I access the player camera?
-No, you can not access the players camera. You can however get the head position and rotation.
+No, you can not access the player's camera. You can, however, get the head position and rotation.
 
 See [VRCPlayerApi.GetTrackingData](https://github.com/Merlin-san/UdonSharp/wiki/vrchat-api#vrchatplayerapi)
  
