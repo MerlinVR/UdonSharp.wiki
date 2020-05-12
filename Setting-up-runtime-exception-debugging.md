@@ -1,4 +1,4 @@
-You will often find yourself with programs that can only be debugged in game. In order to catch these errors and make them easier to understand, U# includes a runtime exception watcher that will look for exceptions from VRChat's output log. The watcher will then output the script and line that threw that exception to your editor's log.
+You will often find yourself with programs that can only be debugged in-game. In order to catch these errors and make them easier to understand, U# includes a runtime exception watcher that will look for exceptions from VRChat's output log. The watcher will then output the script and line that threw that exception to your editor's log.
 
 ### Setup instructions
 #### Editor setup
@@ -11,7 +11,7 @@ You will often find yourself with programs that can only be debugged in game. In
 <img src="https://i.imgur.com/twiUcpa.png" width="30%" height="30%" /> 
 
 #### VRChat client setup
-1. Right click on VRChat in your steam library and click `Properties...`
+1. Right-click on VRChat in your Steam library and click `Properties...`
 
 <img src="https://i.imgur.com/svZWb1J.png" width="30%" height="30%"/> 
 
