@@ -1,13 +1,13 @@
 **Requirements**
 - [Unity 2018.4.20f1](https://unity3d.com/get-unity/download/archive)
-- [VRCSDK3](https://vrchat.com/home/download)
+- [VRCSDK3 + Udon](https://vrchat.com/home/download)
 - [UdonSharp](https://github.com/Merlin-san/UdonSharp/releases)
 
 **Installation**
 
-- Read the [Getting Started With Udon](https://ask.vrchat.com/t/getting-started-with-udon/80) official thread, this has basic installation instructions for Udon.
-- Install the latest version of the VRCSDK3 and UdonSDK linked on the Getting Started thread. Make sure to install VRCSDK3 first.
-- Get the [latest release](https://github.com/Merlin-san/UdonSharp/releases) of UdonSharp and install it to your project.
+- Read the official [Getting Started With Udon](https://ask.vrchat.com/t/getting-started-with-udon/80) thread, this has basic installation instructions for Udon.
+- Install the latest version of [VRCSDK3 + Udon](https://vrchat.com/home/download).
+- Get the [latest release of UdonSharp](https://github.com/Merlin-san/UdonSharp/releases) and install it in your project.
 
 **Getting started**
 
