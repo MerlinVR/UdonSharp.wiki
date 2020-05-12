@@ -6,7 +6,7 @@
 **Installation**
 
 - Read the [Getting Started With Udon](https://ask.vrchat.com/t/getting-started-with-udon/80) official thread, this has basic installation instructions for Udon.
-- Install the latest version of the VRCSDK3 and UdonSDK linked on the getting started thread. Make sure to install VRCSDK3 first.
+- Install the latest version of the VRCSDK3 and UdonSDK linked on the Getting Started thread. Make sure to install VRCSDK3 first.
 - Get the latest release of UdonSharp from here and install it to your project.
 
 **Getting started**
@@ -21,8 +21,8 @@
 **Asset explorer asset creation**
 
 Instead of creating assets from an UdonBehaviour you can also do the following:
-1. Right click in your project asset explorer
+1. Right-click in your project asset explorer
 2. Navigate to Create > U# script
 3. Click U# script, this will open a create file dialog
 4. Choose a name for your script and click Save
-5. This will create a .cs script file and an UdonSharp program asset that's setup for the script in the same directory
+5. This will create a .cs script file and an UdonSharp program asset that's set up for the script in the same directory
