@@ -11,6 +11,9 @@
 * [UdonBehaviour](#udonbehaviour)
 * [VRChatPlayerApi](#vrchatplayerapi)
 
+## Supported Features
+* [Synced Variables](#synced-variables)
+
 ---
 ## API
 
@@ -109,3 +112,14 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Vector3` | GetVelocity() | Returns the player velocity |
 | `Vector3` | GetPosition() | Returns the player position |
 | `Quaternion` | GetRotation() | Returns the player rotation |
+
+
+# Supported Features
+
+### Synced Variables
+| | | Variables | | |
+| --- | --- | --- | --- | --- |
+| Color | Color32 | Quaternion | Vector2 | Vector3 | 
+| Vector4 | bool |  byte | char | double |
+| float | int | long | sbyte | short |
+| string | uint | ulong | ushort | |
