@@ -117,6 +117,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 # Supported Features
 
 ### Synced Variables
+These are the variables that are listed as available for syncing accross the network.
 | | | Variables | | |
 | --- | --- | --- | --- | --- |
 | Color | Color32 | Quaternion | Vector2 | Vector3 | 
