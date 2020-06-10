@@ -18,3 +18,12 @@ No, you can not access the player's camera. You can, however, get the head posit
 See [VRCPlayerApi.GetTrackingData](https://github.com/Merlin-san/UdonSharp/wiki/vrchat-api#vrchatplayerapi)
  
 `Vector3 headPos = localPlayer.GetTrackingData(TrackingData.Head).position`
+
+### Can I have more than one UdonSharp Udon Behavior on a GameObject?
+Yes.
+
+### I'm starting from scratch and need to use C# tutorials. What common aspects of C# don't work in UdonSharp?
+If you are learning UdonSharp and not familiar with C# already, you may run across some things that don't work in Udon and UdonSharp yet. These include, but are not limited to, the following:
+- Enums
+- Inheritance
+- Properties
