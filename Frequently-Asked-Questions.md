@@ -6,7 +6,8 @@
 ### Questions
 * [Does UdonSharp Support X feature?](#does-udonsharp-support-x-feature)
 * [Can I access the player camera?](#can-i-access-the-player-camera)
-
+* [Can I have more than one UdonSharp Udon Behavior on a GameObject?](#can-i-have-more-than-one-udonsharp-udon-behavior-on-a-gameobject)
+* [I'm starting from scratch and need to use C# tutorials. What common aspects of C# don't work in UdonSharp?](#im-starting-from-scratch-and-need-to-use-c-tutorials-what-common-aspects-of-c-dont-work-in-udonsharp)
 ---
 
 ### Does UdonSharp support X feature?
