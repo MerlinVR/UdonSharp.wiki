@@ -27,6 +27,7 @@ Yes.
 If you are learning UdonSharp and not familiar with C# already, you may run across some things that don't work in Udon and UdonSharp yet. These include, but are not limited to, the following:
 - Enums not already defined by Unity
 - Inheritance
+- Interfaces
 - Properties
 - Generic classes (`Class<T>`) and methods
 - Method overloads
