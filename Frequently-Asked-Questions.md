@@ -33,3 +33,5 @@ If you are learning UdonSharp and not familiar with C# already, you may run acro
 - Interfaces
 - Method overloads
 - Properties
+
+The UdonSharp[https://github.com/Merlin-san/UdonSharp/blob/master/README.md#c-features-supported](readme) lists additional specific C# features that do not work.
