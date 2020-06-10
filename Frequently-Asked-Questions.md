@@ -13,6 +13,8 @@
 ### Does UdonSharp support X feature?
 If Udon supports it, then so does UdonSharp.
 
+_Check [Class exposure tree](https://github.com/Merlin-san/UdonSharp/wiki/class-exposure-tree)_
+
 ### Can I access the player camera?
 No, you can not access the player's camera. You can, however, get the head position and rotation.
 
