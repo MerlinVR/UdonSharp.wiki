@@ -12,7 +12,7 @@
 
 # Preamble
 
-Networking is a huge WIP in Udon and currently very finicky. Unless youre up for a challenge you should keep things very very simple.
+Networking is a huge WIP in Udon and currently very finicky. Unless you're up for a challenge you should keep things very very simple.
 The amount of data you can send in a limited time is heavily restricted by VRChat. Sending too much data will lead to "Death Runs" (not all data could be sent and some is lost).
 
 # Ownership
