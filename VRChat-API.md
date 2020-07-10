@@ -86,7 +86,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Boolean` | isPlayerGrounded() | Returns if the player is on the ground or not |
 | `Int32` | GetPlayerId(VRCPlayerApi) | Returns the players instance id |
 | `VRCPlayerApi` | GetPlayerById(Int32) | Returns the player with the given id |
-| `Boolean` | isOwner([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Shows if  you're the owner of a gameObject with a UdonBehaviour on it |
+| `Boolean` | isOwner([gameObject](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/GameObject.html)) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
 | `TrackingData` | GetTrackingData([TrackingDataType](#trackingdatatype)) | Returns the tracking data for the specified type |
 | `Vector3` | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/HumanBodyBones.html)) | Return position data for the given bone |
 | `Quaternion` | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/HumanBodyBones.html)) | Return rotation data for the given bone |
