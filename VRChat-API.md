@@ -75,7 +75,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `var` | GetProgramVariable(String key) | Get a variable from the behaviour |
 | `void` | SetProgramVariable(String key, Var value) | Sets a variable on the behaviour |
 
-### VRChatPlayerApi
+### VRCPlayerApi
 `VRC.SDKBase.VRCPlayerApi`
 | Type | Name | Summary |
 | --- | --- | --- |
