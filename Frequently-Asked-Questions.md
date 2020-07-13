@@ -15,6 +15,9 @@ If Udon supports it, then so does UdonSharp.
 
 _Check [Class exposure tree](https://github.com/Merlin-san/UdonSharp/wiki/class-exposure-tree)_
 
+### Are prefabs supported fully?
+You can use prefabs with Udon and U#, but changes to serialized fields on those prefabs will not propagate to instances of the prefab correctly due to limitations in Unity.
+
 ### Can I access the player camera?
 No, you can not access the player's camera. You can, however, get the head position and rotation.
 
