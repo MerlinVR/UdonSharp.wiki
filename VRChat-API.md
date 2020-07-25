@@ -9,7 +9,7 @@
 * [TrackingData](#trackingdata)
 * [TrackingDataType](#trackingdatatype)
 * [UdonBehaviour](#udonbehaviour)
-* [VRChatPlayerApi](#vrchatplayerapi)
+* [VRCPlayerApi](#vrcplayerapi)
 
 ## Supported Features
 * [Synced Variables](#synced-variables)
