@@ -10,6 +10,7 @@
 * [UdonSharp](udonsharp)
 * [VRChat API](vrchat-api)
 * [Events](events)
+* [Editor Scripting](Editor-Scripting)
 
 **Extra**
 * [Runtime exception debugging](setting-up-runtime-exception-debugging)
