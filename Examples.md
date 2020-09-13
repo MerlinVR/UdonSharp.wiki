@@ -7,7 +7,9 @@
 * [Player Settings](#player-settings)
 * [Interact](#interact)
 * [Teleport Player](#teleport-player)
+* [Get Players](#get-players)
 * [UdonSharp Script Example](#udonsharp-script-example)
+
 
 ---
 
@@ -83,6 +85,29 @@ public class TeleportPlayer : UdonSharpBehaviour
                                           targetPosition.rotation, 
                                           VRC_SceneDescriptor.SpawnOrientation.Default, 
                                           false);
+    }
+}
+```
+
+### Get Players
+Example on how to get all players in the instance.
+```cs
+using UdonSharp;
+using UnityEngine;
+using VRC.SDKBase;
+
+public class GetPlayersExample : UdonSharpBehaviour
+{
+    VRCPlayerApi[] players;
+
+    void Start()
+    {
+        players = new VRCPlayerApi[VRCPlayerApi.GetPlayerCount()];
+        VRCPlayerApi.GetPlayers(players);
+
+        foreach(VRCPlayerApi player in players) {
+            Debug.Log(player.displayName);
+        }
     }
 }
 ```
