@@ -18,25 +18,9 @@ public override void Interact()
 
 ### Detecting when a player enters or exits a station
 
-For making vehicles it can be useful to know when a player has entered or exited a station. Udon provides events for when players enter and exit stations for the situation where you want this info. This is a bit weird in Udon currently since the UI for the VRC_Station inspector does not work correctly.
+For making vehicles it can be useful to know when a player has entered or exited a station. Udon provides events for when players enter and exit stations for the situation where you want this info. 
 
-You must first have a station setup already as described above. 
-
-In order to receive the events, first you must edit the station using the debug inspector. The debug inspector can be opened by clicking the little icon next to the lock icon on the top right of the inspector and selecting the Debug option:
-
-![debug menu](https://i.imgur.com/m8G6O2S.png)
-
-Once in the debug inspector you will see 4 string variables named *On Remote Player Enter Station*, *On Local Player Enter Station*, *On Remote Player Exit Station*, and *On Local Player Exit Station*. 
-
-Both Enter Station fields must have their string value changed to **_onStationEntered** and both Exit Station fields must be set to **_onStationExited** these are case-sensitive and must have the underscore at the beginning. You can technically set other custom event names here, but I don't recommend it since VRC may not support that behavior in the future and you won't be able to get the player API of the player who entered/exited the station.
-
-Your inspector should look like this now:
-
-![station inspector](https://i.imgur.com/FocNli9.png)
-
-You can now switch back to the normal inspector by going to the same drop-down you selected to switch to the debug menu and selecting Normal.
-
-Now if you haven't already, make a U# program. Add a way to enter the station if you want, this can be done in the way noted above with the Interact event.
+If you haven't already, make a U# program. Add a way to enter the station if you want, this can be done in the way noted above with the Interact event.
 
 In order to receive the enter and exit events, you need to add these events to the behaviour, they can be added by adding this code:
 
