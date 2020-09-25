@@ -43,11 +43,21 @@ public override void <method>() {}
 |OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
 |OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
 |OnSpawn|Fired when a object is spawned via network instantiation|
-|OnStationEntered|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
-|OnStationExited|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
-|OnVideoEnd|*No video player support yet*|
-|OnVideoPause|*No video player support yet*|
-|OnVideoPlay|*No video player support yet*|
-|OnVideoStart|*No video player support yet*|
+|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|OnVideoEnd|When the video player ends playback |
+|OnVideoError|When an error occurs with the player |
+|OnVideoLoop|If looping is enabled, this will fire at the end|
+|OnVideoPause|When the video player is paused |
+|OnVideoPlay|When you start playing a video |
+|OnVideoStart|When a video is playing for the first time? |
+|OnVideoReady|When the video player has loaded the url|
 |OnPreSerialization|Fired before sending network data|
 |OnDeserialization|Fired when network data is received|
+|OnPlayerTriggerEnter(VRCPlayerApi)|Player enters a trigger|
+|OnPlayerTriggerStay(VRCPlayerApi)|Player stays in a trigger|
+|OnPlayerTriggerExit(VRCPlayerApi)|Player leaves a trigger|
+|OnPlayerCollisionEnter(VRCPlayerApi)|Player collides with a collider|
+|OnPlayerCollisionStay(VRCPlayerApi)|Player stays on a collider|
+|OnPlayerCollisionExit(VRCPlayerApi)|Player leaves the collider|
+|OnPlayerParticleCollision(VRCPlayerApi)|A collision particle hits the player|
