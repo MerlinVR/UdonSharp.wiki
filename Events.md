@@ -46,7 +46,7 @@ public override void <method>() {}
 |OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |OnVideoEnd|When the video player ends playback |
-|OnVideoError|When an error occurs with the player |
+|OnVideoError(VideoError)|When an error occurs with the player |
 |OnVideoLoop|If looping is enabled, this will fire at the end|
 |OnVideoPause|When the video player is paused |
 |OnVideoPlay|When you start playing a video |
