@@ -12,7 +12,7 @@ These are the method stubs available for Unity events.
 | OnAnimatorIK | OnMouseDown | OnTransformChildrenChanged |
 | OnAnimatorMove | OnMouseDrag | OnTransformParentChanged |
 | OnCollisionEnter | OnMouseEnter | OnTriggerEnter |
-| OnCollisionEnter2D | OnMouseExit | OnTriggerEnter2D |
+|OnCollisionEnter2D | OnMouseExit | OnTriggerEnter2D |
 | OnCollisionExit | OnMouseOver | OnTriggerExit |
 | OnCollisionExit2D | OnMouseUp | OnTriggerExit2D |
 | OnCollisionStay | OnMouseUpAsButton | OnTriggerStay |
