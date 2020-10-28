@@ -98,14 +98,15 @@ using VRC.SDKBase;
 
 public class GetPlayersExample : UdonSharpBehaviour
 {
-    VRCPlayerApi[] players;
+    // World capacity is 10, so we create a new array with length of 20 (Hard cap)
+    VRCPlayerApi[] players = new VRCPlayerApi[20];
 
     void Start()
     {
-        players = new VRCPlayerApi[VRCPlayerApi.GetPlayerCount()];
         VRCPlayerApi.GetPlayers(players);
 
         foreach(VRCPlayerApi player in players) {
+            if(player == null) continue;
             Debug.Log(player.displayName);
         }
     }
