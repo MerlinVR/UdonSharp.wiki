@@ -17,8 +17,13 @@ These videos start with the graph in the first half and cover U# in the second h
 - [VRChat Udon Tutorial | Jumping and PlayerMods](https://www.youtube.com/watch?v=OventaglGCY)
 
 ## Tools
-### cannorin's extern search
+### orels1's UdonToolKit
+Provides a number of useful utility behaviours and a much more powerful attribute system for making custom inspectors for your U# behaviours.
 
+https://github.com/orels1/UdonToolkit/
+
+### cannorin's extern search
+This is fairly out of date at this point since it hasn't had the node registry updated in a while.
 This is a web tool that lets you search what functions are available to Udon
 https://7colou.red/UdonExternSearch/
 
