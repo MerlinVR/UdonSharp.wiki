@@ -107,7 +107,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Void`| GetWalkSpeed() | Returns the current walk speed value |
 | `Void`| GetJumpImpulse() | Returns the current jump impulse value |
 | `Void`| GetGravityStrength() | Returns the current gravity value |
-| `Boolean` | isUserInVR() | Returns if the current user is in VR |
+| `Boolean` | IsUserInVR() | Returns if the current user is in VR |
 | `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
 | `Void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
 | `Void` | SetVelocity([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html)) | Sets the players velocity |
