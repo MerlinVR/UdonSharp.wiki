@@ -13,6 +13,7 @@
 * [Editor Scripting](Editor-Scripting)
 
 **Extra**
+* [Random Tips & Performance pointers](Random-Tips-&-Performance-pointers)
 * [Runtime exception debugging](setting-up-runtime-exception-debugging)
 * [Class Exposure Tree](class-exposure-tree)
 * [Networking Tips & Tricks](Networking-Tips-&-Tricks)
