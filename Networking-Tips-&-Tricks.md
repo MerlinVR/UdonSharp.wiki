@@ -40,5 +40,5 @@ When used in combination with networked events, events are usually processed and
 Synced variables are updated periodically by the owner. Due to the restrictions on the amount of data that can be synced, synced variables are especially costly. However they are also limited per-variable. This is especially noticeable with strings as the max character length is around 50-ish.
 
 # Instantiation
-Instantiation is currently (06/17/2020) not networked. Instantiated objects cannot be correctly synchronized.
+Instantiation is currently (2020-06-17) not networked. Instantiated objects cannot be correctly synchronized.
 The only workaround is to use object-pooling. (Note: Please write a more detailed guide on that)
