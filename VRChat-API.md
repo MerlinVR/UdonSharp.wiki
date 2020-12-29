@@ -83,7 +83,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `String` | displayName | Returns the players display name |
 | `Boolean` | isMaster | Returns if the player is the instance Master |
 | `Int32` | playerId | Returns the players instance id |
-| `Boolean` | isPlayerGrounded() | Returns if the player is on the ground or not |
+| `Boolean` | IsPlayerGrounded() | Returns if the player is on the ground or not |
 | `Int32` | GetPlayerId(VRCPlayerApi) | Returns the players instance id |
 | `VRCPlayerApi` | GetPlayerById(Int32) | Returns the player with the given id |
 | `Int32` | GetPlayerCount() | Returns the player count for the instance |
