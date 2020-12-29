@@ -109,6 +109,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Void`| GetGravityStrength() | Returns the current gravity value |
 | `Boolean` | IsUserInVR() | Returns if the current user is in VR |
 | `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
+| `Void` | Immobilize(bool immobile) | Prevents user from moving |
 | `Void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
 | `Void` | SetVelocity([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html)) | Sets the players velocity |
 | `Vector3` | GetVelocity() | Returns the player velocity |
