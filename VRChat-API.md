@@ -103,10 +103,12 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Void` | SetWalkSpeed(Float) | Sets the players walk speed |
 | `Void` | SetJumpImpulse(Float) | Sets players jump impulse |
 | `Void` | SetGravityStrength(Float) | Sets the players gravity |
-| `Void`| GetRunSpeed() | Returns the current run speed value |
-| `Void`| GetWalkSpeed() | Returns the current walk speed value |
-| `Void`| GetJumpImpulse() | Returns the current jump impulse value |
-| `Void`| GetGravityStrength() | Returns the current gravity value |
+| `Void` | SetStrafeSpeed(Float) | Sets the player's strafe speed.  The default strafe speed is 2.0f. |
+| `Float`| GetRunSpeed() | Returns the current run speed value |
+| `Float`| GetWalkSpeed() | Returns the current walk speed value |
+| `Float`| GetJumpImpulse() | Returns the current jump impulse value |
+| `Float`| GetGravityStrength() | Returns the current gravity value |
+| `Float`| GetStrafeSpeed() | Returns the player's current strafe speed. |
 | `Boolean` | IsUserInVR() | Returns if the current user is in VR |
 | `Void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
 | `Void` | Immobilize(bool immobile) | Prevents user from moving |
