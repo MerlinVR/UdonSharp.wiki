@@ -126,8 +126,8 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Void` | SetAvatarAudioNearRadius(Float) | This sets the maximum start of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's minDistance, and the smaller value is used. |
 | `Void` | SetAvatarAudioFarRadius(Float) | This sets the maximum end of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's maxDistance, and the smaller value is used. |
 | `Void` | SetAvatarAudioVolumetricRadius(Float) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
-| `Void` | SetAvatarAudioForceSpatial(Bool) | If this is on, then Spatialization is enabled for the source, and the spatialBlend is set to 1. |
-| `Void` | SetAvatarAudioForceSpatial(Bool) | This sets whether the audio source should use a pre-configured custom curve. |
+| `Void` | SetAvatarAudioForceSpatial(Bool) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
+| `Void` | SetAvatarAudioCustomCurve(Bool) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
 
 
 # Supported Features
