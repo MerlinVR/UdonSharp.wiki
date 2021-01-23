@@ -44,3 +44,8 @@ https://vrchat.com/home/world/wrld_f8d5f7e4-185c-4b82-8ecb-8ae0c7953085
 Provides a UI to call built-in events with arguments
 
 https://shatoo.booth.pm/items/1958756
+
+### Jordo's Haptics Testing world
+Provides 3 sliders to adjust haptics and test how they feel, to use in your code.
+
+https://vrchat.com/home/launch?worldId=wrld_7f010f63-7a82-4668-b1a5-412b57fb08f5&instanceId=0
