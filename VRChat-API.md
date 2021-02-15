@@ -96,8 +96,8 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `Void` | TeleportTo([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html), [Quaternion](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Quaternion.html), [SpawnOrientation](#spawnorientation)) | Teleports the player to the position, rotation, and the spawn orientation |
 | `Void` | TeleportTo([Vector3](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Vector3.html), [Quaternion](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/Quaternion.html), [SpawnOrientation](#spawnorientation), Boolean lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
 | `Void` | EnablePickup(Boolean) | Set if the player can use pickups or not (*Need Testing*) |
-| `Void` | SetPlayerTag(String key, String value) | Sets a value to the key for the player |
-| `String` | GetPlayerTag(String key) | Returns the value of the given tag for the player |
+| `Void` | SetPlayerTag(String tagName, String tagValue) | Assigns a value to the tag for the player.  Returns null if the tag has not been assigned. |
+| `String` | GetPlayerTag(String tagName) | Returns the value of the given tag for the player. Assign a value of null to clear the tag. |
 | `Void` | ClearPlayerTags() | Clears the tags on the given player |
 | `Void` | SetRunSpeed(Float) | Sets the player run speed |
 | `Void` | SetWalkSpeed(Float) | Sets the players walk speed |
