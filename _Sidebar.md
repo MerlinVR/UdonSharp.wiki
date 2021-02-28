@@ -18,3 +18,4 @@
 * [Class Exposure Tree](class-exposure-tree)
 * [Networking Tips & Tricks](Networking-Tips-&-Tricks)
 * [Using VRC Stations](Using-VRC-Stations)
+* [Exporting to Assembly File](Exporting-to-Assembly-Files)
