@@ -36,7 +36,7 @@ Returns | Name | |
 | --- | --- | --- |
 |`void`|Interact()|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
 |`void`|OnDrop()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|`void`|OnOwnershipTransferred|Fired every time a UdonBehaviour changes owner|
+|`void`|OnOwnershipTransferred()|Fired every time a UdonBehaviour changes owner|
 |`void`|OnPickup()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPickupUseDown()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPickupUseUp()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
@@ -47,7 +47,7 @@ Returns | Name | |
 |`void`|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |`void`|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |`void`|OnVideoEnd()|When the video player ends playback |
-|`void`|OnVideoError(VideoError)|When an error occurs with the player |
+|`void`|OnVideoError(VideoError videoError)|When an error occurs with the player |
 |`void`|OnVideoLoop()|If looping is enabled, this will fire at the end|
 |`void`|OnVideoPause()|When the video player is paused |
 |`void`|OnVideoPlay()|When you start playing a video |
