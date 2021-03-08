@@ -14,6 +14,7 @@
 * [HandType](#handtype)
 * [UdonInputEventType](#udoninputeventtype)
 * [UdonInputEventArgs](#udoninputeventargs)
+* [VideoError](#videoerror)
 
 ## Supported Features
 * [Synced Variables](#synced-variables)
@@ -177,6 +178,16 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
 | `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
 | [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
+
+### VideoError
+`enum VRC.SDK3.Components.Video.VideoError`
+| Name | Summary |
+| --- | --- |
+| Unknown | Unknown error |
+| InvalidURL | Invalid URL |
+| AccessDenied | Access Denied |
+| PlayerError | Player Error |
+| RateLimited | Rate Limited |
 
 
 # Supported Features
