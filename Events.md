@@ -42,6 +42,7 @@ Returns | Name | |
 |`void`|OnPickupUseUp()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
 |`void`|OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
+|`void`|OnPlayerRespawn([VRCPlayerApi]())|Fired when a player respawns|
 |`void`|OnSpawn()|Fired when a object is spawned via network instantiation|
 |`void`|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |`void`|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
