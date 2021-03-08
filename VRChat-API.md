@@ -11,6 +11,9 @@
 * [UdonBehaviour](#udonbehaviour)
 * [VRCPlayerApi](#vrcplayerapi)
 * [VRCInputMethod](#vrcinputmethod)
+* [HandType](#handtype)
+* [UdonInputEventType](#udoninputeventtype)
+* [UdonInputEventArgs](#udoninputeventargs)
 
 ## Supported Features
 * [Synced Variables](#synced-variables)
@@ -19,15 +22,15 @@
 ## API
 
 ### NetworkEventTarget
-`VRC.Udon.Common.Interfaces.NetworkEventTarget`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `enum` | All  | Everyone in the instance |
-| `enum` | Owner | Owner of the gameObject |
+`enum VRC.Udon.Common.Interfaces.NetworkEventTarget`
+| Name | Summary |
+| --- | --- |
+| All  | All players in the instance |
+| Owner | Owner of the game object |
 
 
 ### Networking
-`VRC.SDKBase.Networking`
+`class VRC.SDKBase.Networking`
 | Type | Name | Summary |
 | --- | --- | --- |
 | `bool` | isMaster | Returns if the local player is the instance master |
@@ -40,29 +43,30 @@
 | `void` | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
 
 ### SpawnOrientation
-`VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `enum` | Default  | |
-| `enum` | AlignPlayerWithSpawnPoint | |
-| `enum` | AlignRoomWithSpawnPoint | |
+`enum VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
+| Name | Summary |
+| --- | --- |
+| Default  | Use the VRChat default spawn behaviour (currently the same as AlignPlayerWithSpawnPoint) |
+| AlignPlayerWithSpawnPoint | Aligns player with the rotation of the spawn transform |
+| AlignRoomWithSpawnPoint | Aligns players room scale to be centered on spawn point |
 
 ### TrackingData
-`VRC.SDKBase.VRCPlayerApi.TrackingData`
+`struct VRC.SDKBase.VRCPlayerApi.TrackingData`
 | Type | Name | Summary |
 | --- | --- | --- |
-| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | position | |
-| [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | rotation | |
+| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | position | The position of the player's tracking point |
+| [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | rotation | The rotation of the player's tracking point |
 
 ### TrackingDataType
-`VRC.SDKBase.VRCPlayerApi.TrackingDataType`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `enum` | Head | |
-| `enum` | LeftHand | |
-| `enum` | RightHand | |
+`enum VRC.SDKBase.VRCPlayerApi.TrackingDataType`
+| Name | Summary |
+| --- | --- |
+| Head | The player's head tracking data |
+| LeftHand | The player's left hand tracking data |
+| RightHand | The player's right hand tracking data |
 
 ### UdonBehaviour
+`class VRC.Udon.UdonBehaviour`
 A UdonBehaviour can be fetched with GetComponent.<br>
 Currently *do not* support `GetComponent<T>()`
 ```cs
@@ -77,7 +81,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `void` | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
 
 ### VRCPlayerApi
-`VRC.SDKBase.VRCPlayerApi`
+`class VRC.SDKBase.VRCPlayerApi`
 | Type | Name | Summary |
 | --- | --- | --- |
 | `bool` | isLocal | Returns if the given player is the local or remote |
@@ -131,25 +135,48 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `void` | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
 
 ### VRCInputMethod
-`VRC.SDKBase.VRCInputMethod`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `enum` | Keyboard (0) | Keyboard input method |
-| `enum` | Mouse (1) | Mouse input method |
-| `enum` | Controller (2) | Controller input method |
-| `enum` | Gaze (3) | Gaze input method |
-| `enum` | Vive (5) | Vive input method |
-| `enum` | Oculus (6) | Oculus input method |
-| `enum` | Count (7) | Maximum number of input methods available. |
+`enum VRC.SDKBase.VRCInputMethod`
+| Name | Summary |
+| --- | --- |
+| Keyboard (0) | Keyboard input method |
+| Mouse (1) | Mouse input method |
+| Controller (2) | Controller input method |
+| Gaze (3) | Gaze input method |
+| Vive (5) | Vive input method |
+| Oculus (6) | Oculus input method |
+| Count (7) | Maximum number of input methods available. |
 
 ### InputManager
-`VRC.SDKBase.InputManager`
+`class VRC.SDKBase.InputManager`
 | Type | Name | Summary |
 | --- | --- | --- |
 | `bool` | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
 | [`VRCInputMethod`](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
 | `void` | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
 | `void` | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
+
+### HandType
+`enum VRC.Udon.Common.HandType`
+| Name | Summary |
+| --- | --- |
+| RIGHT | Right hand |
+| LEFT | Left hand |
+
+### UdonInputEventType
+`enum VRC.Udon.Common.HandType`
+| Name | Summary |
+| --- | --- |
+| BUTTON | Button event |
+| AXIS | Axis event |
+
+### UdonInputEventArgs
+`struct VRC.Udon.Common.UdonInputEventArgs`
+| Type | Name | Summary |
+| --- | --- | --- |
+| [`UdonInputEventType`](#udoninputeventtype) | eventType |  |
+| `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
+| `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
+| [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
 
 
 # Supported Features
