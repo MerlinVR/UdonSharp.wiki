@@ -32,32 +32,43 @@ These methods **have** to be public
 public override void <method>() {}
 ```
 
-| Name | |
-| --- | --- |
-|Interact|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
-|OnDrop|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|OnOwnershipTransferred|Fired every time a UdonBehaviour changes owner|
-|OnPickup|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|OnPickupUseDown|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|OnPickupUseUp|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
-|OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
-|OnSpawn|Fired when a object is spawned via network instantiation|
-|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
-|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
-|OnVideoEnd|When the video player ends playback |
-|OnVideoError(VideoError)|When an error occurs with the player |
-|OnVideoLoop|If looping is enabled, this will fire at the end|
-|OnVideoPause|When the video player is paused |
-|OnVideoPlay|When you start playing a video |
-|OnVideoStart|When a video is playing for the first time? |
-|OnVideoReady|When the video player has loaded the url|
-|OnPreSerialization|Fired before sending network data|
-|OnDeserialization|Fired when network data is received|
-|OnPlayerTriggerEnter(VRCPlayerApi)|Player enters a trigger|
-|OnPlayerTriggerStay(VRCPlayerApi)|Player stays in a trigger|
-|OnPlayerTriggerExit(VRCPlayerApi)|Player leaves a trigger|
-|OnPlayerCollisionEnter(VRCPlayerApi)|Player collides with a collider|
-|OnPlayerCollisionStay(VRCPlayerApi)|Player stays on a collider|
-|OnPlayerCollisionExit(VRCPlayerApi)|Player leaves the collider|
-|OnPlayerParticleCollision(VRCPlayerApi)|A collision particle hits the player|
+Returns | Name | |
+| --- | --- | --- |
+|`void`|Interact()|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
+|`void`|OnDrop()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|`void`|OnOwnershipTransferred|Fired every time a UdonBehaviour changes owner|
+|`void`|OnPickup()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|`void`|OnPickupUseDown()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|`void`|OnPickupUseUp()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
+|`void`|OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
+|`void`|OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
+|`void`|OnSpawn()|Fired when a object is spawned via network instantiation|
+|`void`|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|`void`|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|`void`|OnVideoEnd()|When the video player ends playback |
+|`void`|OnVideoError(VideoError)|When an error occurs with the player |
+|`void`|OnVideoLoop()|If looping is enabled, this will fire at the end|
+|`void`|OnVideoPause()|When the video player is paused |
+|`void`|OnVideoPlay()|When you start playing a video |
+|`void`|OnVideoStart()|When a video is playing for the first time? |
+|`void`|OnVideoReady()|When the video player has loaded the url|
+|`void`|OnPreSerialization()|Fired before sending network data|
+|`void`|OnDeserialization()|Fired when network data is received|
+|`void`|OnPlayerTriggerEnter(VRCPlayerApi)|Player enters a trigger|
+|`void`|OnPlayerTriggerStay(VRCPlayerApi)|Player stays in a trigger|
+|`void`|OnPlayerTriggerExit(VRCPlayerApi)|Player leaves a trigger|
+|`void`|OnPlayerCollisionEnter(VRCPlayerApi)|Player collides with a collider|
+|`void`|OnPlayerCollisionStay(VRCPlayerApi)|Player stays on a collider|
+|`void`|OnPlayerCollisionExit(VRCPlayerApi)|Player leaves the collider|
+|`void`|OnPlayerParticleCollision(VRCPlayerApi)|A collision particle hits the player|
+|`void`|MidiNoteOn(int channel, int number, int velocity)|Triggered when a Note On message is received, typically by pressing a key / pad on your device. See [Midi in Udon](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
+|`void`|MidiNoteOff(int channel, int number, int velocity)|Triggered when a Note Off message is received, typically by releasing a key / pad on your device. See [Midi in Udon](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
+|`void`|MidiControlChange(int channel, int number, int value)|Triggered when a control change is received. These are typically sent by knobs and sliders on your Midi device. See [Midi Events](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
+|`void`|InputJump(bool value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputUse(bool value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputGrab(bool value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputDrop(bool value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputMoveHorizontal(float value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputMoveVertical(float value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputLookHorizontal(float value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
+|`void`|InputLookVertical(float value, VRC.Udon.Common.UdonInputEventArgs args)|See [Input Events](https://docs.vrchat.com/v2021.1.4/docs/input-events) for more information.|
