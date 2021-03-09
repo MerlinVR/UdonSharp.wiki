@@ -164,7 +164,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | LEFT | Left hand |
 
 ### UdonInputEventType
-`enum VRC.Udon.Common.HandType`
+`enum VRC.Udon.Common.UdonInputEventType`
 | Name | Summary |
 | --- | --- |
 | BUTTON | Button event |
@@ -174,7 +174,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 `struct VRC.Udon.Common.UdonInputEventArgs`
 | Type | Name | Summary |
 | --- | --- | --- |
-| [`UdonInputEventType`](#udoninputeventtype) | eventType |  |
+| [`UdonInputEventType`](#udoninputeventtype) | eventType | The type of input event that was fired. |
 | `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
 | `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
 | [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
