@@ -3,6 +3,8 @@
 <Text/Code>
 -->
 ## API
+* [Mobility](#mobility)
+* [VRCStation](#vrcstation)
 * [NetworkEventTarget](#networkeventtarget)
 * [Networking](#networking)
 * [SpawnOrientation](#spawnorientation)
@@ -21,6 +23,29 @@
 
 ---
 ## API
+
+### Mobility
+`enum VRC.SDKBase.VRCStation.Mobility`
+| Name | Summary |
+| --- | --- |
+| Mobile | Allow users to move when seated in station |
+| Immobilize | Prevents user from moving |
+| ImmobilizeForVehicle | Same as Immobilized but optimized for moving stations |
+
+### VRCStation
+`class VRC.SDKBase.VRCStation`
+| Type | Name | Summary |
+| --- | --- | --- |
+| [`Mobility`](#mobility) | PlayerMobility | Determines if the player be able to move.  Default value is `VRCStation.Mobility.Immobilize`. |
+| `bool` | canUseStationFromStation | Determines if the user can switch stations when sitting in a station. Default value is `true`. |
+| [`RuntimeAnimatorController`](https://docs.unity3d.com/ScriptReference/RuntimeAnimatorController.html) | animatorController | Used to override normal seating animations with a custom one. |
+| `bool` | disableStationExit | If the user cannot exit the station by usual means, use triggers to unseat the user |
+| `bool` | seated | Is this a station that the user should be sitting in? Default value is `true`. See [here](https://docs.vrchat.com/docs/vrc_station) for more information. |
+| [`Tranform`](https://docs.unity3d.com/ScriptReference/Transform.html) | stationEnterPlayerLocation | Transform used to define where the user should be transported to when seated |
+| [`Tranform`](https://docs.unity3d.com/ScriptReference/Transform.html) | stationExitPlayerLocation | Transform used to define where the user should be transported to when they are unseated |
+| `void` | UseStation([VRCPlayerApi](#vrcplayerapi) player) | Uses the station |
+| `void` | ExitStation([VRCPlayerApi](#vrcplayerapi) player) | Exits the station |
+
 
 ### NetworkEventTarget
 `enum VRC.Udon.Common.Interfaces.NetworkEventTarget`
