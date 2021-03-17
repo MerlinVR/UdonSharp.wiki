@@ -118,7 +118,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `int` | GetPlayerId([VRCPlayerApi](#vrcplayerapi) player) | Returns the players instance id |
 | [`VRCPlayerApi`](#vrcplayerapi) | GetPlayerById(int playerId) | Returns the player with the given id |
 | `int` | GetPlayerCount() | Returns the player count for the instance |
-| [`VRCPlayerApi[]`](#vrcplayerapi) | GetPlayers(VRCPlayerApi[] players) | Populates the VRCPlayerApi array with current players. `players` must be an array large enough to hold the players as returned by `VRCPlayerApi.GetPlayerCount`.  The return value is the array that was passed into this method. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
+| [`VRCPlayerApi[]`](#vrcplayerapi) | GetPlayers(VRCPlayerApi[] players) | Populates and returns an array with the current players in the instance. The array parameter must be preallocated with at least `VRCPlayerApi.GetPlayerCount` elements. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
 | `bool` | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
 | [`TrackingData`](#trackingdata) | GetTrackingData([TrackingDataType](#trackingdatatype) tt) | Returns the tracking data for the specified type |
 | [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return position data for the given bone |
