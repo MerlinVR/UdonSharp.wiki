@@ -36,16 +36,17 @@ Returns | Name | |
 | --- | --- | --- |
 |`void`|Interact()|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
 |`void`|OnDrop()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|`void`|OnOwnershipTransferred()|Fired every time a UdonBehaviour changes owner|
+|`bool`|OnOwnershipRequest(VRCPlayerApi requester, VRCPlayerApi newOwner)|Fired when an UdonBehaviour is going to change owner.  Returning `false` will reject the change in ownership.|
+|`void`|OnOwnershipTransferred(VRCPlayerApi player)|Fired every time a UdonBehaviour changes owner|
 |`void`|OnPickup()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPickupUseDown()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPickupUseUp()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|`void`|OnPlayerJoined([VRCPlayerApi]())|Fired when a new player joins the instance|
-|`void`|OnPlayerLeft([VRCPlayerApi]())|Fired when a player leaves the instance|
-|`void`|OnPlayerRespawn([VRCPlayerApi]())|Fired when a player respawns|
+|`void`|OnPlayerJoined(VRCPlayerApi player)|Fired when a new player joins the instance|
+|`void`|OnPlayerLeft(VRCPlayerApi player)|Fired when a player leaves the instance|
+|`void`|OnPlayerRespawn(VRCPlayerApi player)|Fired when a player respawns|
 |`void`|OnSpawn()|Fired when a object is spawned via network instantiation|
-|`void`|OnStationEntered(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
-|`void`|OnStationExited(VRCPlayerApi)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|`void`|OnStationEntered(VRCPlayerApi player)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
+|`void`|OnStationExited(VRCPlayerApi player)|Requires [VRC_Station](https://docs.vrchat.com/docs/vrc_station)|
 |`void`|OnVideoEnd()|When the video player ends playback |
 |`void`|OnVideoError(VideoError videoError)|When an error occurs with the player |
 |`void`|OnVideoLoop()|If looping is enabled, this will fire at the end|
@@ -54,14 +55,15 @@ Returns | Name | |
 |`void`|OnVideoStart()|When a video is playing for the first time? |
 |`void`|OnVideoReady()|When the video player has loaded the url|
 |`void`|OnPreSerialization()|Fired before sending network data|
+|`void`|OnPostSerialization()|Fired after sending network data|
 |`void`|OnDeserialization()|Fired when network data is received|
-|`void`|OnPlayerTriggerEnter(VRCPlayerApi)|Player enters a trigger|
-|`void`|OnPlayerTriggerStay(VRCPlayerApi)|Player stays in a trigger|
-|`void`|OnPlayerTriggerExit(VRCPlayerApi)|Player leaves a trigger|
-|`void`|OnPlayerCollisionEnter(VRCPlayerApi)|Player collides with a collider|
-|`void`|OnPlayerCollisionStay(VRCPlayerApi)|Player stays on a collider|
-|`void`|OnPlayerCollisionExit(VRCPlayerApi)|Player leaves the collider|
-|`void`|OnPlayerParticleCollision(VRCPlayerApi)|A collision particle hits the player|
+|`void`|OnPlayerTriggerEnter(VRCPlayerApi player)|Player enters a trigger|
+|`void`|OnPlayerTriggerStay(VRCPlayerApi player)|Player stays in a trigger|
+|`void`|OnPlayerTriggerExit(VRCPlayerApi player)|Player leaves a trigger|
+|`void`|OnPlayerCollisionEnter(VRCPlayerApi player)|Player collides with a collider|
+|`void`|OnPlayerCollisionStay(VRCPlayerApi player)|Player stays on a collider|
+|`void`|OnPlayerCollisionExit(VRCPlayerApi player)|Player leaves the collider|
+|`void`|OnPlayerParticleCollision(VRCPlayerApi player)|A collision particle hits the player|
 |`void`|MidiNoteOn(int channel, int number, int velocity)|Triggered when a Note On message is received, typically by pressing a key / pad on your device. See [Midi in Udon](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
 |`void`|MidiNoteOff(int channel, int number, int velocity)|Triggered when a Note Off message is received, typically by releasing a key / pad on your device. See [Midi in Udon](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
 |`void`|MidiControlChange(int channel, int number, int value)|Triggered when a control change is received. These are typically sent by knobs and sliders on your Midi device. See [Midi Events](https://docs.vrchat.com/v2021.1.4/docs/midi) for more information.|
