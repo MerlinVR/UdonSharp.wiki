@@ -9,7 +9,7 @@ All supported attributes in UdonSharp
 |[Header](https://docs.unity3d.com/ScriptReference/HeaderAttribute.html)|[HideInInspector](https://docs.unity3d.com/ScriptReference/HideInInspector.html)|[NonSerialized](https://docs.microsoft.com/dotnet/api/system.nonserializedattribute)|
 |[SerializeField](https://docs.unity3d.com/ScriptReference/SerializeField.html)|[Space](https://docs.unity3d.com/ScriptReference/SpaceAttribute.html)|[Tooltip](https://docs.unity3d.com/ScriptReference/TooltipAttribute.html)|
 |[ColorUsage](https://docs.unity3d.com/ScriptReference/ColorUsageAttribute.html)|[GradientUsage](https://docs.unity3d.com/ScriptReference/GradientUsageAttribute.html)|[TextArea](https://docs.unity3d.com/ScriptReference/TextAreaAttribute.html)|
-|[UdonSynced](#udonsynced)| [DefaultExecutionOrder](#defaultexecutionorder) | |
+|[UdonSynced](#udonsynced)|[DefaultExecutionOrder](#defaultexecutionorder)|[UdonBehaviourSyncMode](#udonbehavioursyncmode)|
 
 
 ## UdonSynced
@@ -26,6 +26,20 @@ All supported attributes in UdonSharp
 | None | No interpolation |
 | Linear | Lerp |
 | Smooth | *Some kind of smoothed syncing* |
+
+## UdonBehaviourSyncMode
+`[UdonBehaviourSyncMode]` / `[UdonBehaviourSyncMode(BehaviourSyncMode)]`
+
+Enforces a chosen sync mode and performs additional validation on synced variables where appropriate.
+
+### BehaviourSyncMode
+`UdonSharp.BehaviourSyncMode`
+
+| Name | Summary |
+| --- | --- |
+| Any | Nothing is enforced and the behaviours can be set to either sync type by the user. This is the default when no attribute is specified. |
+| Continuous | Synced variables will be updated automatically at a very frequent rate, but may not always reliably update to save bandwidth. |
+| Manual | Synced variables are updated manually by the user less frequently, but ensures that updates are reliable when requested. |
 
 ## DefaultExecutionOrder
 
