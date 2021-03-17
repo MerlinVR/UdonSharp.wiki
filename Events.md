@@ -36,7 +36,7 @@ Returns | Name | |
 | --- | --- | --- |
 |`void`|Interact()|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
 |`void`|OnDrop()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
-|`bool`|OnOwnershipRequest(VRCPlayerApi requester, VRCPlayerApi newOwner)|Fired when an UdonBehaviour is going to change owner.  Returning `false` will reject the change in ownership.|
+|`bool`|OnOwnershipRequest(VRCPlayerApi requester, VRCPlayerApi newOwner)|Fired when an UdonBehaviour is going to change owner.  Returning `true` will accept the change in ownership, and returning `false` will reject the change in ownership.|
 |`void`|OnOwnershipTransferred(VRCPlayerApi player)|Fired every time a UdonBehaviour changes owner|
 |`void`|OnPickup()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`void`|OnPickupUseDown()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
