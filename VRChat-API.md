@@ -97,7 +97,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | void | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
 | object | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
 | void | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
-| void | RequestSerialization() | Triggers the serialization and transmission of any synced variable data to remote clients. |
+| void | RequestSerialization() | Triggers the serialization and transmission of any synced variable data to remote clients.  This is typically used when a behaviour is set to manual syncing mode. |
 
 ### VRCPlayerApi
 `class VRC.SDKBase.VRCPlayerApi`
