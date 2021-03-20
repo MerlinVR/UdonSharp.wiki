@@ -13,7 +13,7 @@
 * [UdonInputEventArgs](#udoninputeventargs)
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
-* [VRC_MirrorReflection](#vrc_mirrorreflection)
+* [VRCMirrorReflection](#vrcmirrorreflection)
 * [VRCObjectPool](#vrcobjectpool)
 * [VRCObjectSync](#vrcobjectsync)
 
@@ -232,7 +232,8 @@ A UI component for end users to input a custom URL and output to Udon programs a
 | [VRCUrl](#vrcurl) | GetUrl() | Retrieves the current value of the input field. |
 | void | SetUrl([VRCUrl](#vrcurl) url) | Sets the URL displayed in the input field. |
 
-### VRC_MirrorReflection
+### VRCMirrorReflection
+`class VRC.SDK3.Components.VRCMirrorReflection`
 `class VRC.SDKBase.VRC_MirrorReflection`
 
 A component that manages a mirror surface on an object.
