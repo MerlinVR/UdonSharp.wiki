@@ -54,8 +54,8 @@
 | [RuntimeAnimatorController](https://docs.unity3d.com/ScriptReference/RuntimeAnimatorController.html) | animatorController | Used to override normal seating animations with a custom one. |
 | bool | disableStationExit | If the user cannot exit the station by usual means, use triggers to unseat the user |
 | bool | seated | Is this a station that the user should be sitting in? Default value is `true`. See [here](https://docs.vrchat.com/docs/vrc_station) for more information. |
-| [Tranform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationEnterPlayerLocation | Transform used to define where the user should be transported to when seated |
-| [Tranform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationExitPlayerLocation | Transform used to define where the user should be transported to when they are unseated |
+| [Transform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationEnterPlayerLocation | Transform used to define where the user should be transported to when seated |
+| [Transform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationExitPlayerLocation | Transform used to define where the user should be transported to when they are unseated |
 
 #### Methods
 | Returns | Name | Summary |
