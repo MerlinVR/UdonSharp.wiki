@@ -2,8 +2,8 @@
 ### <Title>
 <Text/Code>
 -->
-# API
-## Classes
+## API
+### Classes
 * [VRCStation](#vrcstation)
 * [Networking](#networking)
 * [TrackingData](#trackingdata)
@@ -13,7 +13,7 @@
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
 
-## Enums
+### Enums
 * [EventTiming](#eventtiming)
 * [Mobility](#mobility)
 * [NetworkEventTarget](#networkeventtarget)
@@ -33,57 +33,74 @@
 
 ### VRCStation
 `class VRC.SDKBase.VRCStation`
+
+#### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
-| [`Mobility`](#mobility) | PlayerMobility | Determines if the player be able to move.  Default value is `VRCStation.Mobility.Immobilize`. |
-| `bool` | canUseStationFromStation | Determines if the user can switch stations when sitting in a station. Default value is `true`. |
-| [`RuntimeAnimatorController`](https://docs.unity3d.com/ScriptReference/RuntimeAnimatorController.html) | animatorController | Used to override normal seating animations with a custom one. |
-| `bool` | disableStationExit | If the user cannot exit the station by usual means, use triggers to unseat the user |
-| `bool` | seated | Is this a station that the user should be sitting in? Default value is `true`. See [here](https://docs.vrchat.com/docs/vrc_station) for more information. |
-| [`Tranform`](https://docs.unity3d.com/ScriptReference/Transform.html) | stationEnterPlayerLocation | Transform used to define where the user should be transported to when seated |
-| [`Tranform`](https://docs.unity3d.com/ScriptReference/Transform.html) | stationExitPlayerLocation | Transform used to define where the user should be transported to when they are unseated |
-| `void` | UseStation([VRCPlayerApi](#vrcplayerapi) player) | Uses the station |
-| `void` | ExitStation([VRCPlayerApi](#vrcplayerapi) player) | Exits the station |
+| [Mobility](#mobility) | PlayerMobility | Determines if the player be able to move.  Default value is `VRCStation.Mobility.Immobilize`. |
+| bool | canUseStationFromStation | Determines if the user can switch stations when sitting in a station. Default value is `true`. |
+| [RuntimeAnimatorController](https://docs.unity3d.com/ScriptReference/RuntimeAnimatorController.html) | animatorController | Used to override normal seating animations with a custom one. |
+| bool | disableStationExit | If the user cannot exit the station by usual means, use triggers to unseat the user |
+| bool | seated | Is this a station that the user should be sitting in? Default value is `true`. See [here](https://docs.vrchat.com/docs/vrc_station) for more information. |
+| [Tranform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationEnterPlayerLocation | Transform used to define where the user should be transported to when seated |
+| [Tranform](https://docs.unity3d.com/ScriptReference/Transform.html) | stationExitPlayerLocation | Transform used to define where the user should be transported to when they are unseated |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| void | UseStation([VRCPlayerApi](#vrcplayerapi) player) | Uses the station |
+| void | ExitStation([VRCPlayerApi](#vrcplayerapi) player) | Exits the station |
 
 ### Networking
 `class VRC.SDKBase.Networking`
+
+#### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
-| `bool` | isMaster | Returns if the local player is the instance master |
-| [`VRCPlayerApi`](#vrcplayerapi) | LocalPlayer | Returns the current player |
-| `bool` | IsOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the given player is the owner over the object |
-| `bool` | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the local player is the owner of the object |
-|  [`VRCPlayerApi`](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the over of the given object |
-| `void` | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
-| `bool` | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
-| `void` | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
+| bool | isMaster | Returns if the local player is the instance master |
+| [VRCPlayerApi](#vrcplayerapi) | LocalPlayer | Returns the current player |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| bool | IsOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the given player is the owner over the object |
+| bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the local player is the owner of the object |
+|  [VRCPlayerApi](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the over of the given object |
+| void | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
+| bool | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
+| void | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
 
 ### TrackingData
 `struct VRC.SDKBase.VRCPlayerApi.TrackingData`
+
+#### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
-| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | position | The position of the player's tracking point |
-| [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | rotation | The rotation of the player's tracking point |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | position | The position of the player's tracking point |
+| [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | rotation | The rotation of the player's tracking point |
 
 ### UdonBehaviour
 `class VRC.Udon.UdonBehaviour`
+
 A UdonBehaviour can be fetched with GetComponent.<br>
-Currently *do not* support `GetComponent<T>()`
+Currently *does not* support `GetComponent<T>()`
 ```cs
 UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 ```
 
-| Type | Name | Summary |
+#### Methods
+| Returns | Name | Summary |
 | --- | --- | --- |
-| `void` | SendCustomEvent(string eventName) | Runs a public method on the behaviour |
-| `void` | SendCustomNetworkEvent([NetworkEventTarget](#networkeventtarget) target, string eventName) | Runs a public method over the network |
-| `void` | SendCustomEventDelayed(string eventName, float delaySeconds, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a time delay |
-| `void` | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
-| `object` | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
-| `void` | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
+| void | SendCustomEvent(string eventName) | Runs a public method on the behaviour |
+| void | SendCustomNetworkEvent([NetworkEventTarget](#networkeventtarget) target, string eventName) | Runs a public method over the network |
+| void | SendCustomEventDelayed(string eventName, float delaySeconds, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a time delay |
+| void | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
+| object | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
+| void | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
 
 ### VRCPlayerApi
 `class VRC.SDKBase.VRCPlayerApi`
+
 #### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
@@ -143,6 +160,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 
 ### InputManager
 `class VRC.SDKBase.InputManager`
+
 #### Methods
 | Returns | Name | Summary |
 | --- | --- | --- |
@@ -167,7 +185,7 @@ Provides contextual data for an input event.
 ### VRCUrl
 `class VRC.SDKBase.VRCUrl`
 
-[VRCUrl](#vrcurl) objects currently cannot be constructed at runtime in Udon and are typically constructed at editor time, or retrieved from a [VRCUrlInputField](#vrcurlinputfield).
+[VRCUrl](#vrcurl) objects currently cannot be constructed at runtime in Udon and are typically constructed at editor time via editor scripts, or retrieved from a [VRCUrlInputField](#vrcurlinputfield).
 
 #### Constructor
 | Name | Summary |
@@ -276,8 +294,8 @@ A UI component for end users to input a custom URL and output to Udon programs a
 
 ### Synced Variables
 These are the variables that are listed as available for syncing across the network. Note that partial support exists for byte, sbyte, short, ushort, and ulong, but are currently bugged and may not give you the results you expect.
-| | | Variables | | |
+| | | Variables | | |
 | --- | --- | --- | --- | --- |
-| Color | Color32 | Quaternion | Vector2 | Vector3 | 
-| Vector4 | bool | char | double | float |
-| int | long | string | uint | [VRCUrl] |
+| [Color](https://docs.unity3d.com/ScriptReference/Color.html) | [Color32](https://docs.unity3d.com/ScriptReference/Color32.html) | [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html) | [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | 
+| [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html) | bool | char | double | float |
+| int | long | string | uint | [VRCUrl](#vrcurl) |
