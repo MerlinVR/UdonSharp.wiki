@@ -14,6 +14,7 @@
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
 * [VRC_MirrorReflection](#vrc_mirrorreflection)
+* [VRCObjectPool](#vrcobjectpool)
 
 ### Enums
 * [EventTiming](#eventtiming)
@@ -236,6 +237,22 @@ A component that manages a mirror surface on an object.
 | bool | m_DisablePixelLights | Disables real-time pixel shaded point and spot lighting. Pixel shaded lights will fall-back to vertex lighting when this is enabled. |
 | bool | TurnOffMirrorOcclusion | Disables occlusion culling on the mirror. Enable this if you see objects flickering in the mirror. |
 | [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html) | m_ReflectLayers | Only objects on the selected layers will be rendered in the mirror. Objects on the Water layer are never rendered in mirrors. |
+
+### VRCObjectPool
+`class VRC.SDK3.Components.VRCObjectPool`
+
+A component that manages a pool of objects.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| [GameObject[]](https://docs.unity3d.com/ScriptReference/GameObject.html) | Pool | The objects being managed by this object pool. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) | TryToSpawn() | Returns an unused object from the object pool where available, otherwise returns null. |
+| void | Return([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Places the specified object back into the pool, freeing it up for future reuse. |
 
 
 ## Enums
