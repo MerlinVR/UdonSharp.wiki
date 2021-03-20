@@ -4,6 +4,7 @@
 -->
 ## API
 ### Classes
+* [Utilities](#utilities)
 * [VRCStation](#vrcstation)
 * [Networking](#networking)
 * [TrackingData](#trackingdata)
@@ -31,6 +32,14 @@
 ---
 
 ## Classes
+
+### Utilities
+`class VRC.SDKBase.Utilities`
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| bool | IsValid(object obj) | Returns true is the specified object is valid and not a null reference.  This is typically used to check [VRCPlayerApi](#vrcplayerapi) objects after a player has left an instance, or for [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) objects that have been been destroyed. |
 
 ### VRCStation
 `class VRC.SDKBase.VRCStation`
