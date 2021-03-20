@@ -12,7 +12,7 @@
 * [UdonInputEventArgs](#udoninputeventargs)
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
-* [VRC_MirrorReflection](#vrcmirrorreflection)
+* [VRC_MirrorReflection](#vrc_mirrorreflection)
 
 ### Enums
 * [EventTiming](#eventtiming)
