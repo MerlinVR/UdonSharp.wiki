@@ -3,6 +3,7 @@
 <Text/Code>
 -->
 ## API
+* [EventTiming](#eventtiming)
 * [Mobility](#mobility)
 * [VRCStation](#vrcstation)
 * [NetworkEventTarget](#networkeventtarget)
@@ -23,6 +24,12 @@
 
 ---
 ## API
+
+### EventTiming
+`enum VRC.Udon.Common.Enums.EventTiming`
+| Name | Summary |
+| --- | --- |
+| Update | Updates the current delay of the event |
 
 ### Mobility
 `enum VRC.SDKBase.VRCStation.Mobility`
@@ -103,6 +110,8 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | --- | --- | --- |
 | `void` | SendCustomEvent(string eventName) | Runs a public method on the behaviour |
 | `void` | SendCustomNetworkEvent([NetworkEventTarget](#networkeventtarget) target, string eventName) | Runs a public method over the network |
+| `void` | SendCustomEventDelayed(string eventName, float delaySeconds, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a time delay |
+| `void` | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
 | `object` | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
 | `void` | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
 
