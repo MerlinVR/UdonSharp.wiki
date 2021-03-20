@@ -15,6 +15,7 @@
 * [VRCUrlInputField](#vrcurlinputfield)
 * [VRC_MirrorReflection](#vrc_mirrorreflection)
 * [VRCObjectPool](#vrcobjectpool)
+* [VRCObjectSync](#vrcobjectsync)
 
 ### Enums
 * [EventTiming](#eventtiming)
@@ -241,7 +242,13 @@ A component that manages a mirror surface on an object.
 ### VRCObjectPool
 `class VRC.SDK3.Components.VRCObjectPool`
 
-A component that manages a pool of objects.
+VRC Object Pool provides a lightweight method of managing an array of game objects. The pool will manage and synchronize the active state of each object it holds.
+
+Objects are made active by the pool via the TryToSpawn node, which will return the object that was made active, or a null object if none are available. Objects may be returned to the pool by the pool's owner, and automatically disabled, via the Return node.
+
+When objects are enabled by the pool the OnSpawn event is fired, which an udon behaviour on the object may listen for.
+
+Late joiners will have the objects automatically made active or inactive where appropriate.
 
 #### Properties
 | Type | Name | Summary |
@@ -254,6 +261,24 @@ A component that manages a pool of objects.
 | [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) | TryToSpawn() | Returns an unused object from the object pool where available, otherwise returns null. |
 | void | Return([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Places the specified object back into the pool, freeing it up for future reuse. |
 
+### VRCObjectSync
+`class VRC.SDK3.Components.VRCObjectSync`
+
+This component will automatically sync the Transform (position, rotation scale) and Rigidbody (physics) of the object you put it on.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| bool | AllowCollisionOwnershipTransfer | Should ownership of object transfer if it collides with an object owned by another player. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| void | SetKinematic(bool value) | Changes the kinematic state, usually handled by the Rigidbody of the object but controlled here for sync purposes. When the kinematic state is on, this Rigidbody ignores forces, collisions and joints. |
+| void | SetGravity(bool value) | Changes the gravity state, usually handled by the Rigidbody of the object but controlled here for sync purposes. |
+| void | FlagDiscontinuity() | Trigger this when you want to teleport the object - the changes you make this frame will be applied without smoothing. |
+| void | TeleportTo([Transform](https://docs.unity3d.com/ScriptReference/Transform.html) targetLocation) | Moves the object to the specified location. |
+| void | Respawn() | Moves the object back to its original spawn location. |
 
 ## Enums
 
