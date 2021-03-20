@@ -12,6 +12,7 @@
 * [UdonInputEventArgs](#udoninputeventargs)
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
+* [VRC_MirrorReflection](#vrcmirrorreflection)
 
 ### Enums
 * [EventTiming](#eventtiming)
@@ -97,6 +98,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | void | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
 | object | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
 | void | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
+| [Type](https://docs.microsoft.com/dotnet/api/system.type) | GetProgramVariableType(string symbolName) | Retrieves the type of the specified variable from the behaviour. |
 | void | RequestSerialization() | Triggers the serialization and transmission of any synced variable data to remote clients.  This is typically used when a behaviour is set to manual syncing mode. |
 
 ### VRCPlayerApi
@@ -213,6 +215,18 @@ A UI component for end users to input a custom URL and output to Udon programs a
 | --- | --- | --- |
 | [VRCUrl](#vrcurl) | GetUrl() | Retrieves the current value of the input field. |
 | void | SetUrl([VRCUrl](#vrcurl) url) | Sets the URL displayed in the input field. |
+
+### VRC_MirrorReflection
+`class VRC.SDKBase.VRC_MirrorReflection`
+
+A component that manages a mirror surface on an object.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| bool | m_DisablePixelLights | Disables real-time pixel shaded point and spot lighting. Pixel shaded lights will fall-back to vertex lighting when this is enabled. |
+| bool | TurnOffMirrorOcclusion | Disables occlusion culling on the mirror. Enable this if you see objects flickering in the mirror. |
+| [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html) | m_ReflectLayers | Only objects on the selected layers will be rendered in the mirror. Objects on the Water layer are never rendered in mirrors. |
 
 
 ## Enums
