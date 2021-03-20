@@ -2,42 +2,32 @@
 ### <Title>
 <Text/Code>
 -->
-## API
-* [EventTiming](#eventtiming)
-* [Mobility](#mobility)
+# API
+## Classes
 * [VRCStation](#vrcstation)
-* [NetworkEventTarget](#networkeventtarget)
 * [Networking](#networking)
-* [SpawnOrientation](#spawnorientation)
 * [TrackingData](#trackingdata)
-* [TrackingDataType](#trackingdatatype)
 * [UdonBehaviour](#udonbehaviour)
 * [VRCPlayerApi](#vrcplayerapi)
+* [UdonInputEventArgs](#udoninputeventargs)
+
+## Enums
+* [EventTiming](#eventtiming)
+* [Mobility](#mobility)
+* [NetworkEventTarget](#networkeventtarget)
+* [SpawnOrientation](#spawnorientation)
+* [TrackingDataType](#trackingdatatype)
 * [VRCInputMethod](#vrcinputmethod)
 * [HandType](#handtype)
 * [UdonInputEventType](#udoninputeventtype)
-* [UdonInputEventArgs](#udoninputeventargs)
 * [VideoError](#videoerror)
 
 ## Supported Features
 * [Synced Variables](#synced-variables)
 
 ---
-## API
 
-### EventTiming
-`enum VRC.Udon.Common.Enums.EventTiming`
-| Name | Summary |
-| --- | --- |
-| Update | Updates the current delay of the event |
-
-### Mobility
-`enum VRC.SDKBase.VRCStation.Mobility`
-| Name | Summary |
-| --- | --- |
-| Mobile | Allow users to move when seated in station |
-| Immobilize | Prevents user from moving |
-| ImmobilizeForVehicle | Same as Immobilized but optimized for moving stations |
+## Classes
 
 ### VRCStation
 `class VRC.SDKBase.VRCStation`
@@ -53,15 +43,6 @@
 | `void` | UseStation([VRCPlayerApi](#vrcplayerapi) player) | Uses the station |
 | `void` | ExitStation([VRCPlayerApi](#vrcplayerapi) player) | Exits the station |
 
-
-### NetworkEventTarget
-`enum VRC.Udon.Common.Interfaces.NetworkEventTarget`
-| Name | Summary |
-| --- | --- |
-| All  | All players in the instance |
-| Owner | Owner of the game object |
-
-
 ### Networking
 `class VRC.SDKBase.Networking`
 | Type | Name | Summary |
@@ -75,28 +56,12 @@
 | `bool` | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
 | `void` | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
 
-### SpawnOrientation
-`enum VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
-| Name | Summary |
-| --- | --- |
-| Default  | Use the VRChat default spawn behaviour (currently the same as AlignPlayerWithSpawnPoint) |
-| AlignPlayerWithSpawnPoint | Aligns player with the rotation of the spawn transform |
-| AlignRoomWithSpawnPoint | Aligns players room scale to be centered on spawn point |
-
 ### TrackingData
 `struct VRC.SDKBase.VRCPlayerApi.TrackingData`
 | Type | Name | Summary |
 | --- | --- | --- |
 | [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | position | The position of the player's tracking point |
 | [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | rotation | The rotation of the player's tracking point |
-
-### TrackingDataType
-`enum VRC.SDKBase.VRCPlayerApi.TrackingDataType`
-| Name | Summary |
-| --- | --- |
-| Head | The player's head tracking data |
-| LeftHand | The player's left hand tracking data |
-| RightHand | The player's right hand tracking data |
 
 ### UdonBehaviour
 `class VRC.Udon.UdonBehaviour`
@@ -169,6 +134,63 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | `void` | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
 | `void` | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
 
+### InputManager
+`class VRC.SDKBase.InputManager`
+| Type | Name | Summary |
+| --- | --- | --- |
+| `bool` | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
+| [`VRCInputMethod`](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
+| `void` | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
+| `void` | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
+
+### UdonInputEventArgs
+`struct VRC.Udon.Common.UdonInputEventArgs`
+| Type | Name | Summary |
+| --- | --- | --- |
+| [`UdonInputEventType`](#udoninputeventtype) | eventType | The type of input event that was fired. |
+| `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
+| `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
+| [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
+
+## Enums
+
+### EventTiming
+`enum VRC.Udon.Common.Enums.EventTiming`
+| Name | Summary |
+| --- | --- |
+| Update | Updates the current delay of the event |
+
+### Mobility
+`enum VRC.SDKBase.VRCStation.Mobility`
+| Name | Summary |
+| --- | --- |
+| Mobile | Allow users to move when seated in station |
+| Immobilize | Prevents user from moving |
+| ImmobilizeForVehicle | Same as Immobilized but optimized for moving stations |
+
+### NetworkEventTarget
+`enum VRC.Udon.Common.Interfaces.NetworkEventTarget`
+| Name | Summary |
+| --- | --- |
+| All  | All players in the instance |
+| Owner | Owner of the game object |
+
+### SpawnOrientation
+`enum VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
+| Name | Summary |
+| --- | --- |
+| Default  | Use the VRChat default spawn behaviour (currently the same as AlignPlayerWithSpawnPoint) |
+| AlignPlayerWithSpawnPoint | Aligns player with the rotation of the spawn transform |
+| AlignRoomWithSpawnPoint | Aligns players room scale to be centered on spawn point |
+
+### TrackingDataType
+`enum VRC.SDKBase.VRCPlayerApi.TrackingDataType`
+| Name | Summary |
+| --- | --- |
+| Head | The player's head tracking data |
+| LeftHand | The player's left hand tracking data |
+| RightHand | The player's right hand tracking data |
+
 ### VRCInputMethod
 `enum VRC.SDKBase.VRCInputMethod`
 | Name | Summary |
@@ -180,15 +202,6 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | Vive (5) | Vive input method |
 | Oculus (6) | Oculus input method |
 | Count (7) | Maximum number of input methods available. |
-
-### InputManager
-`class VRC.SDKBase.InputManager`
-| Type | Name | Summary |
-| --- | --- | --- |
-| `bool` | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
-| [`VRCInputMethod`](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
-| `void` | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
-| `void` | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
 
 ### HandType
 `enum VRC.Udon.Common.HandType`
@@ -203,15 +216,6 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | --- | --- |
 | BUTTON | Button event |
 | AXIS | Axis event |
-
-### UdonInputEventArgs
-`struct VRC.Udon.Common.UdonInputEventArgs`
-| Type | Name | Summary |
-| --- | --- | --- |
-| [`UdonInputEventType`](#udoninputeventtype) | eventType | The type of input event that was fired. |
-| `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
-| `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
-| [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
 
 ### VideoError
 `enum VRC.SDK3.Components.Video.VideoError`
