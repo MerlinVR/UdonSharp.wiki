@@ -10,6 +10,8 @@
 * [UdonBehaviour](#udonbehaviour)
 * [VRCPlayerApi](#vrcplayerapi)
 * [UdonInputEventArgs](#udoninputeventargs)
+* [VRCUrl](#vrcurl)
+* [VRCUrlInputField](#vrcurlinputfield)
 
 ## Enums
 * [EventTiming](#eventtiming)
@@ -82,75 +84,117 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 
 ### VRCPlayerApi
 `class VRC.SDKBase.VRCPlayerApi`
+#### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
-| `bool` | isLocal | Returns if the given player is the local or remote |
-| `string` | displayName | Returns the players display name |
-| `bool` | isMaster | Returns if the player is the instance Master |
-| `int` | playerId | Returns the players instance id |
-| `bool` | IsPlayerGrounded() | Returns if the player is on the ground or not |
-| `int` | GetPlayerId([VRCPlayerApi](#vrcplayerapi) player) | Returns the players instance id |
-| [`VRCPlayerApi`](#vrcplayerapi) | GetPlayerById(int playerId) | Returns the player with the given id |
-| `int` | GetPlayerCount() | Returns the player count for the instance |
-| [`VRCPlayerApi[]`](#vrcplayerapi) | GetPlayers(VRCPlayerApi[] players) | Populates and returns an array with the current players in the instance. The array parameter must be preallocated with at least `VRCPlayerApi.GetPlayerCount` elements. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
-| `bool` | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
-| [`TrackingData`](#trackingdata) | GetTrackingData([TrackingDataType](#trackingdatatype) tt) | Returns the tracking data for the specified type |
-| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return position data for the given bone |
-| [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return rotation data for the given bone |
-| `void` | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot) | Teleports the player to the position with rotation |
-| `void` | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation) | Teleports the player to the position, rotation, and the spawn orientation |
-| `void` | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation, bool lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
-| `void` | EnablePickup(bool enable) | Set if the player can use pickups or not (*Need Testing*) |
-| `void` | SetPlayerTag(string tagName, string tagValue) | Assigns a value to the tag for the player.  Returns null if the tag has not been assigned. |
-| `string` | GetPlayerTag(string tagName) | Returns the value of the given tag for the player. Assign a value of null to clear the tag. |
-| `void` | ClearPlayerTags() | Clears the tags on the given player |
-| `void` | SetRunSpeed(float speed) | Sets the player run speed |
-| `void` | SetWalkSpeed(float speed) | Sets the players walk speed |
-| `void` | SetJumpImpulse(float impulse) | Sets players jump impulse |
-| `void` | SetGravityStrength(float strength) | Sets the players gravity |
-| `void` | SetStrafeSpeed(float speed) | Sets the player's strafe speed.  The default strafe speed is 2.0f. |
-| `float` | GetRunSpeed() | Returns the current run speed value |
-| `float` | GetWalkSpeed() | Returns the current walk speed value |
-| `float` | GetJumpImpulse() | Returns the current jump impulse value |
-| `float` | GetGravityStrength() | Returns the current gravity value |
-| `float` | GetStrafeSpeed() | Returns the player's current strafe speed. |
-| `bool` | IsUserInVR() | Returns if the current user is in VR |
-| `void` | UseLegacyLocomotion() | Sets the locomotion to the old system |
-| `void` | Immobilize(bool immobile) | Prevents user from moving |
-| `void` | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
-| `void` | SetVelocity([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) velocity) | Sets the players velocity |
-| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetVelocity() | Returns the player velocity |
-| [`Vector3`](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetPosition() | Returns the player position |
-| [`Quaternion`](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetRotation() | Returns the player rotation |
-| `void` | SetVoiceGain(float gain) | Add boost to the Player's voice in decibels, range 0-24 |
-| `void` | SetVoiceDistanceNear(float near) | The near radius, in meters, where volume begins to fall off. It is strongly recommended to leave the Near value at zero for realism and effective spatialization for user voices. In Meters, Range 0 - 1,000,000 |
-| `void` | SetVoiceDistanceFar(float far) | This sets the end of the range for hearing the user's voice. Default is 25 meters. You can lower this to make another player's voice not travel as far, all the way to 0 to effectively 'mute' the player. In Meters, Range is 0 - 1,000,000 |
-| `void` | SetVoiceVolumetricRadius(float radius) | A player's voice is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. Keep this at zero unless you know what you're doing. In Meters, Range is 0 -1,000. Default 0 |
-| `void` | SetVoiceLowpass(bool enabled) | When a voice is some distance off, it is passed through a low-pass filter to help with understanding noisy worlds. You can disable this if you want to skip this filter. For example, if you intend for a player to use their voice channel to play a high-quality DJ mix, turning this filter off is advisable. |
-| `void` | SetAvatarAudioGain(float gain) | Set the Maximum Gain allowed on Avatar Audio. Default is 10. In Decibels, Range 0-10 |
-| `void` | SetAvatarAudioNearRadius(float distance) | This sets the maximum start of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's minDistance, and the smaller value is used. |
-| `void` | SetAvatarAudioFarRadius(float distance) | This sets the maximum end of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's maxDistance, and the smaller value is used. |
-| `void` | SetAvatarAudioVolumetricRadius(float radius) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
-| `void` | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
-| `void` | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
+| bool | isLocal | Returns if the given player is the local or remote |
+| string | displayName | Returns the players display name |
+| bool | isMaster | Returns if the player is the instance Master |
+| int | playerId | Returns the players instance id |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| bool | IsPlayerGrounded() | Returns if the player is on the ground or not |
+| int | GetPlayerId([VRCPlayerApi](#vrcplayerapi) player) | Returns the players instance id |
+| [VRCPlayerApi](#vrcplayerapi) | GetPlayerById(int playerId) | Returns the player with the given id |
+| int | GetPlayerCount() | Returns the player count for the instance |
+| [VRCPlayerApi[]](#vrcplayerapi) | GetPlayers([VRCPlayerApi[]](#vrcplayerapi) players) | Populates and returns an array with the current players in the instance. The array parameter must be preallocated with at least `VRCPlayerApi.GetPlayerCount` elements. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
+| bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
+| [TrackingData](#trackingdata) | GetTrackingData([TrackingDataType](#trackingdatatype) tt) | Returns the tracking data for the specified type |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return position data for the given bone |
+| [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return rotation data for the given bone |
+| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot) | Teleports the player to the position with rotation |
+| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation) | Teleports the player to the position, rotation, and the spawn orientation |
+| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation, bool lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
+| void | EnablePickup(bool enable) | Set if the player can use pickups or not (*Need Testing*) |
+| void | SetPlayerTag(string tagName, string tagValue) | Assigns a value to the tag for the player.  Returns null if the tag has not been assigned. |
+| string | GetPlayerTag(string tagName) | Returns the value of the given tag for the player. Assign a value of null to clear the tag. |
+| void | ClearPlayerTags() | Clears the tags on the given player |
+| void | SetRunSpeed(float speed) | Sets the player run speed |
+| void | SetWalkSpeed(float speed) | Sets the players walk speed |
+| void | SetJumpImpulse(float impulse) | Sets players jump impulse |
+| void | SetGravityStrength(float strength) | Sets the players gravity |
+| void | SetStrafeSpeed(float speed) | Sets the player's strafe speed.  The default strafe speed is 2.0f. |
+| float | GetRunSpeed() | Returns the current run speed value |
+| float | GetWalkSpeed() | Returns the current walk speed value |
+| float | GetJumpImpulse() | Returns the current jump impulse value |
+| float | GetGravityStrength() | Returns the current gravity value |
+| float | GetStrafeSpeed() | Returns the player's current strafe speed. |
+| bool | IsUserInVR() | Returns if the current user is in VR |
+| void | UseLegacyLocomotion() | Sets the locomotion to the old system |
+| void | Immobilize(bool immobile) | Prevents user from moving |
+| void | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
+| void | SetVelocity([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) velocity) | Sets the players velocity |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetVelocity() | Returns the player velocity |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetPosition() | Returns the player position |
+| [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetRotation() | Returns the player rotation |
+| void | SetVoiceGain(float gain) | Add boost to the Player's voice in decibels, range 0-24 |
+| void | SetVoiceDistanceNear(float near) | The near radius, in meters, where volume begins to fall off. It is strongly recommended to leave the Near value at zero for realism and effective spatialization for user voices. In Meters, Range 0 - 1,000,000 |
+| void | SetVoiceDistanceFar(float far) | This sets the end of the range for hearing the user's voice. Default is 25 meters. You can lower this to make another player's voice not travel as far, all the way to 0 to effectively 'mute' the player. In Meters, Range is 0 - 1,000,000 |
+| void | SetVoiceVolumetricRadius(float radius) | A player's voice is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. Keep this at zero unless you know what you're doing. In Meters, Range is 0 -1,000. Default 0 |
+| void | SetVoiceLowpass(bool enabled) | When a voice is some distance off, it is passed through a low-pass filter to help with understanding noisy worlds. You can disable this if you want to skip this filter. For example, if you intend for a player to use their voice channel to play a high-quality DJ mix, turning this filter off is advisable. |
+| void | SetAvatarAudioGain(float gain) | Set the Maximum Gain allowed on Avatar Audio. Default is 10. In Decibels, Range 0-10 |
+| void | SetAvatarAudioNearRadius(float distance) | This sets the maximum start of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's minDistance, and the smaller value is used. |
+| void | SetAvatarAudioFarRadius(float distance) | This sets the maximum end of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's maxDistance, and the smaller value is used. |
+| void | SetAvatarAudioVolumetricRadius(float radius) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
+| void | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
+| void | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
 
 ### InputManager
 `class VRC.SDKBase.InputManager`
-| Type | Name | Summary |
+#### Methods
+| Returns | Name | Summary |
 | --- | --- | --- |
-| `bool` | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
-| [`VRCInputMethod`](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
-| `void` | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
-| `void` | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
+| bool | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
+| [VRCInputMethod](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
+| void | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
+| void | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
 
 ### UdonInputEventArgs
 `struct VRC.Udon.Common.UdonInputEventArgs`
+
+Provides contextual data for an input event.
+
+#### Properties
 | Type | Name | Summary |
 | --- | --- | --- |
-| [`UdonInputEventType`](#udoninputeventtype) | eventType | The type of input event that was fired. |
-| `bool` | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
-| `float` | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
-| [`HandType`](#handtype) | handType | The hand that the input event occurred on. |
+| [UdonInputEventType](#udoninputeventtype) | eventType | The type of input event that was fired. |
+| bool | boolValue | The value of the input method when an `InputJump`, `InputUse`, `InputGrab` or `InputDrop` event is fired. |
+| float | floatValue | The value of the input method when an `InputMoveHorizontal`, `InputMoveVertical`, `InputLookHorizontal` or `InputLookVertical` event is fired. |
+| [HandType](#handtype) | handType | The hand that the input event occurred on. For desktop users, the keyboard is the left hand and the mouse is the right hand. |
+
+### VRCUrl
+`class VRC.SDKBase.VRCUrl`
+
+[VRCUrl](#vrcurl) objects currently cannot be constructed at runtime in Udon and are typically constructed at editor time, or retrieved from a [VRCUrlInputField](#vrcurlinputfield).
+
+#### Constructor
+| Name | Summary |
+| --- | --- |
+| VRCUrl(string url) | Constructor that takes a URL as input. |
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| [VRCUrl](#vrcurl) | Empty | An empty URL. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| string | Get() | Retrieves the current value of the URL. |
+
+### VRCUrlInputField
+`class VRC.SDK3.Components.VRCUrlInputField`
+
+A UI component for end users to input a custom URL and output to Udon programs as a [VRCUrl](#vrcurl).
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| [VRCUrl](#vrcurl) | GetUrl() | Retrieves the current value of the input field. |
+| void | SetUrl([VRCUrl](#vrcurl) url) | Sets the URL displayed in the input field. |
+
 
 ## Enums
 
@@ -193,15 +237,15 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 
 ### VRCInputMethod
 `enum VRC.SDKBase.VRCInputMethod`
-| Name | Summary |
-| --- | --- |
-| Keyboard (0) | Keyboard input method |
-| Mouse (1) | Mouse input method |
-| Controller (2) | Controller input method |
-| Gaze (3) | Gaze input method |
-| Vive (5) | Vive input method |
-| Oculus (6) | Oculus input method |
-| Count (7) | Maximum number of input methods available. |
+| Name | Value | Summary |
+| --- | --- | --- |
+| Keyboard | 0 | Keyboard input method |
+| Mouse | 1 | Mouse input method |
+| Controller | 2 | Controller input method |
+| Gaze | 3 | Gaze input method |
+| Vive | 5 | Vive input method |
+| Oculus | 6 | Oculus input method |
+| Count | 7 | Maximum number of input methods available. |
 
 ### HandType
 `enum VRC.Udon.Common.HandType`
@@ -236,4 +280,4 @@ These are the variables that are listed as available for syncing across the netw
 | --- | --- | --- | --- | --- |
 | Color | Color32 | Quaternion | Vector2 | Vector3 | 
 | Vector4 | bool | char | double | float |
-| int | long | string | uint | |
+| int | long | string | uint | [VRCUrl] |
