@@ -81,6 +81,11 @@
 | void | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
 | bool | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
 | void | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
+| string | GetUniqueName([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | |
+| [DateTime](https://docs.microsoft.com/dotnet/api/system.datetime) | GetNetworkDateTime() | |
+| double | GetServerTimeInSeconds() | Returns the current server time in seconds. |
+| int | GetServerTimeInMilliseconds() | Returns the current server time in milliseconds. |
+| double | CalculateServerDeltaTime(double timeInSeconds, double previousTimeInSeconds) | Calculates the difference between two server time stamps as returned by `GetServerTimeInSeconds()`. |
 
 ### TrackingData
 `struct VRC.SDKBase.VRCPlayerApi.TrackingData`
