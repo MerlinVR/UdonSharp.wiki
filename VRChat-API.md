@@ -341,11 +341,8 @@ A component used to display an avatar in a world, and allows users to switch to 
 | --- | --- | --- |
 | void | Drop() | Drops the pickup if it is being held by a player. |
 | void | Drop([VRCPlayerApi](#vrcplayerapi) instigator) | Drops the pickup if it is being held by a player. Note that the pickup will only drop if `instigator` is the player who is holding the pickup. |
-| void | GenerateHapticEvent(float duration = 0.25f, float amplitude = 0.5f, float frequency = 0.5f) | Plays haptic feedback on the player's controller. Default values are duration: 0.25, amplitude: 0.5, frequency: 0.5. |
+| void | GenerateHapticEvent(float duration, float amplitude, float frequency) | Plays haptic feedback on the player's controller. Default values are duration: 0.25, amplitude: 0.5, frequency: 0.5. |
 | void | PlayHaptics() | Plays haptic feedback on the player's controller. |
-
-
-
 
 ### VRCPortalMarker
 `class VRC.SDK3.Components.VRCPortalMarker` / `class VRC.SDKBase.VRC_PortalMarker`
@@ -370,7 +367,9 @@ A component used to create portals to other rooms.
 
 | Name | Summary |
 | --- | --- |
-| Update | Updates the current delay of the event |
+| Update | The event is fired in during the Update() event. |
+| LateUpdate | The event is fired in during the LateUpdate() event. |
+| FixedUpdate | The event is fired in during the FixedUpdate() event. |
 
 ### Mobility
 `enum VRC.SDKBase.VRCStation.Mobility`
