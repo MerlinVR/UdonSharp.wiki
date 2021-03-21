@@ -27,6 +27,9 @@
 * [HandType](#handtype)
 * [UdonInputEventType](#udoninputeventtype)
 * [VideoError](#videoerror)
+* [AutoHoldMode](#autoholdmode)
+* [PickupOrientation](#pickuporientation)
+* [PickupHand](#pickuphand)
 
 ## Supported Features
 * [Synced Variables](#synced-variables)
@@ -361,6 +364,30 @@ This component will automatically sync the Transform (position, rotation scale) 
 | AccessDenied | Access Denied |
 | PlayerError | Player Error |
 | RateLimited | Rate Limited |
+
+### AutoHoldMode
+`enum VRC.SDKBase.VRC_Pickup.AutoHoldMode`
+| Name | Summary |
+| --- | --- |
+| AutoDetect | Automatically detect which behaviour to apply. |
+| Yes | After the grab button is released the pickup remains in the hand until the drop button is pressed and released. |
+| No | After the grab button is released the pickup is let go. |
+
+### PickupOrientation
+`enum VRC.SDKBase.VRC_Pickup.PickupOrientation`
+| Name | Summary |
+| --- | --- |
+| Any | Any orientation |
+| Grip | Grip orientation |
+| Gun | Gun orientation |
+
+### PickupHand
+`enum VRC.SDKBase.VRC_Pickup.PickupHand`
+| Name | Summary |
+| --- | --- |
+| None | No hand |
+| Left | Left hand |
+| Right | Right hand |
 
 
 # Supported Features
