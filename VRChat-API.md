@@ -16,6 +16,9 @@
 * [VRCMirrorReflection](#vrcmirrorreflection)
 * [VRCObjectPool](#vrcobjectpool)
 * [VRCObjectSync](#vrcobjectsync)
+* [VRCAvatarPedestal](#vrcavatarpedestal)
+* [VRCPickup](#vrcpickup)
+* [VRCPortalMarker](#vrcportalmarker)
 
 ### Enums
 * [EventTiming](#eventtiming)
@@ -288,6 +291,77 @@ This component will automatically sync the Transform (position, rotation scale) 
 | void | FlagDiscontinuity() | Trigger this when you want to teleport the object - the changes you make this frame will be applied without smoothing. |
 | void | TeleportTo([Transform](https://docs.unity3d.com/ScriptReference/Transform.html) targetLocation) | Moves the object to the specified location. |
 | void | Respawn() | Moves the object back to its original spawn location. |
+
+### VRCAvatarPedestal
+`class VRC.SDK3.Components.VRCAvatarPedestal` / `class VRC.SDKBase.VRC_AvatarPedestal`
+
+A component used to display an avatar in a world, and allows users to switch to the associated avatar.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| string | blueprintId | Blueprint Id of the avatar to be shown. |
+| [Transform](https://docs.unity3d.com/ScriptReference/Transform.html) | Placement | Transform to display the avatar on. |
+| bool | ChangeAvatarsOnUse | If set to true, switches the user to the avatar set on the pedestal when used. |
+| float | scale | How big or small the avatar should be, only affects the pedestal avatar. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| void | SwitchAvatar(string id) | Changes the blue print id associated with the pedestal and updates the view for all users. |
+| void | SetAvatarUse([VRCPlayerApi](#vrcplayerapi) instigator) | Causes the player to switch to the associated avatar. `instigator` must be the local player as returned by `Networking.LocalPlayer`. |
+
+### VRCPickup
+`class VRC.SDK3.Components.VRCPickup` / `class VRC.SDKBase.VRC_Pickup`
+
+A component used to display an avatar in a world, and allows users to switch to the associated avatar.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| [ForceMode](https://docs.unity3d.com/ScriptReference/ForceMode.html) | MomentumTransferMethod | This defines how the collision force will be added to the other object which was hit, using `Rigidbody.AddForceAtPosition`. Note that the force will only be added if `AllowCollisionTransfer` is on. |
+| bool | DisallowTheft | If other users are allowed to take the pickup out of some else's grip. |
+| [Transform](https://docs.unity3d.com/ScriptReference/Transform.html) | ExactGun | The position object will be held if set to Exact Gun. |
+| [Transform](https://docs.unity3d.com/ScriptReference/Transform.html) | ExactGrip | The position object will be held if set to Exact Grip. |
+| bool | allowManipulationWhenEquipped | Should the user be able to manipulate the pickup while the pickup is held if using a controller. |
+| [PickupOrientation](#pickuporientation) | orientation | What way the object will be held. |
+| [AutoHoldMode](#autoholdmode) | AutoHold | Should the pickup remain in the users hand after they let go of the grab button. |
+| string | InteractionText | Tooltip text that is displayed when holding the pickup. |
+| string | UseText | Tooltip text that is displayed when hovering over the pickup. |
+| float | ThrowVelocityBoostMinSpeed | How fast the object needs to move to be thrown. |
+| float | ThrowVelocityBoostScale | How much throwing should scale, higher = faster thrown while lower means slower throw speed. |
+| bool | pickupable | Determines whether you can pickup the object. |
+| float | proximity | The maximum distance a player can be away from a pickup to interact with it. |
+| [VRCPlayerApi](#vrcplayerapi) | currentPlayer | The player that is currently holding the pickup. |
+| bool | IsHeld | Determines whether the pickup is currently being held by a player. |
+| [PickupHand](#pickuphand) | currentHand | The hand that the player is holding the pickup with. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| void | Drop() | Drops the pickup if it is being held by a player. |
+| void | Drop([VRCPlayerApi](#vrcplayerapi) instigator) | Drops the pickup if it is being held by a player. Note that the pickup will only drop if `instigator` is the player who is holding the pickup. |
+| void | GenerateHapticEvent(float duration = 0.25f, float amplitude = 0.5f, float frequency = 0.5f) | Plays haptic feedback on the player's controller. Default values are duration: 0.25, amplitude: 0.5, frequency: 0.5. |
+| void | PlayHaptics() | Plays haptic feedback on the player's controller. |
+
+
+
+
+### VRCPortalMarker
+`class VRC.SDK3.Components.VRCPortalMarker` / `class VRC.SDKBase.VRC_PortalMarker`
+
+A component used to create portals to other rooms.
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| string | roomId | Room Id of the destination room. |
+
+#### Methods
+| Returns | Name | Summary |
+| --- | --- | --- |
+| void | RefreshPortal() | Refreshes the portal displayed to the player. |
+
 
 ## Enums
 
