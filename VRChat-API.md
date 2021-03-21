@@ -236,9 +236,7 @@ A UI component for end users to input a custom URL and output to Udon programs a
 | void | SetUrl([VRCUrl](#vrcurl) url) | Sets the URL displayed in the input field. |
 
 ### VRCMirrorReflection
-`class VRC.SDK3.Components.VRCMirrorReflection`
-
-`class VRC.SDKBase.VRC_MirrorReflection`
+`class VRC.SDK3.Components.VRCMirrorReflection` / `class VRC.SDKBase.VRC_MirrorReflection`
 
 A component that manages a mirror surface on an object.
 
