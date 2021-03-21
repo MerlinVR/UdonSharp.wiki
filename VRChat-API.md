@@ -47,7 +47,7 @@
 | bool | IsValid(object obj) | Returns true is the specified object is valid and not a null reference, otherwise false.  This is typically used to check [VRCPlayerApi](#vrcplayerapi) objects after a player has left the instance, or [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) objects that have been destroyed. |
 
 ### VRCStation
-`class VRC.SDKBase.VRCStation`
+`class VRC.SDK3.Components.VRCStation` / `class VRC.SDKBase.VRCStation`
 
 #### Properties
 | Type | Name | Summary |
@@ -375,9 +375,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 | RateLimited | Rate Limited |
 
 ### AutoHoldMode
-`enum VRC.SDK3.Components.VRCPickup.AutoHoldMode`
-
-`enum VRC.SDKBase.VRC_Pickup.AutoHoldMode`
+`enum VRC.SDK3.Components.VRCPickup.AutoHoldMode` / `enum VRC.SDKBase.VRC_Pickup.AutoHoldMode`
 
 | Name | Summary |
 | --- | --- |
@@ -386,9 +384,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 | No | After the grab button is released the pickup is let go. |
 
 ### PickupOrientation
-`enum VRC.SDK3.Components.VRCPickup.PickupOrientation`
-
-`enum VRC.SDKBase.VRC_Pickup.PickupOrientation`
+`enum VRC.SDK3.Components.VRCPickup.PickupOrientation` / `enum VRC.SDKBase.VRC_Pickup.PickupOrientation`
 
 | Name | Summary |
 | --- | --- |
@@ -397,9 +393,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 | Gun | Gun orientation |
 
 ### PickupHand
-`enum VRC.SDK3.Components.VRCPickup.PickupHand`
-
-`enum VRC.SDKBase.VRC_Pickup.PickupHand`
+`enum VRC.SDK3.Components.VRCPickup.PickupHand` / `enum VRC.SDKBase.VRC_Pickup.PickupHand`
 
 | Name | Summary |
 | --- | --- |
