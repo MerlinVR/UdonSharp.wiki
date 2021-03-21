@@ -294,12 +294,14 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### EventTiming
 `enum VRC.Udon.Common.Enums.EventTiming`
+
 | Name | Summary |
 | --- | --- |
 | Update | Updates the current delay of the event |
 
 ### Mobility
 `enum VRC.SDKBase.VRCStation.Mobility`
+
 | Name | Summary |
 | --- | --- |
 | Mobile | Allow users to move when seated in station |
@@ -308,6 +310,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### NetworkEventTarget
 `enum VRC.Udon.Common.Interfaces.NetworkEventTarget`
+
 | Name | Summary |
 | --- | --- |
 | All  | All players in the instance |
@@ -315,6 +318,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### SpawnOrientation
 `enum VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation`
+
 | Name | Summary |
 | --- | --- |
 | Default  | Use the VRChat default spawn behaviour (currently the same as AlignPlayerWithSpawnPoint) |
@@ -323,6 +327,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### TrackingDataType
 `enum VRC.SDKBase.VRCPlayerApi.TrackingDataType`
+
 | Name | Summary |
 | --- | --- |
 | Head | The player's head tracking data |
@@ -331,6 +336,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### VRCInputMethod
 `enum VRC.SDKBase.VRCInputMethod`
+
 | Name | Value | Summary |
 | --- | --- | --- |
 | Keyboard | 0 | Keyboard input method |
@@ -343,6 +349,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### HandType
 `enum VRC.Udon.Common.HandType`
+
 | Name | Summary |
 | --- | --- |
 | RIGHT | Right hand |
@@ -350,6 +357,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### UdonInputEventType
 `enum VRC.Udon.Common.UdonInputEventType`
+
 | Name | Summary |
 | --- | --- |
 | BUTTON | Button event |
@@ -357,6 +365,7 @@ This component will automatically sync the Transform (position, rotation scale) 
 
 ### VideoError
 `enum VRC.SDK3.Components.Video.VideoError`
+
 | Name | Summary |
 | --- | --- |
 | Unknown | Unknown error |
@@ -366,7 +375,10 @@ This component will automatically sync the Transform (position, rotation scale) 
 | RateLimited | Rate Limited |
 
 ### AutoHoldMode
+`enum VRC.SDK3.Components.VRCPickup.AutoHoldMode`
+
 `enum VRC.SDKBase.VRC_Pickup.AutoHoldMode`
+
 | Name | Summary |
 | --- | --- |
 | AutoDetect | Automatically detect which behaviour to apply. |
@@ -374,7 +386,10 @@ This component will automatically sync the Transform (position, rotation scale) 
 | No | After the grab button is released the pickup is let go. |
 
 ### PickupOrientation
+`enum VRC.SDK3.Components.VRCPickup.PickupOrientation`
+
 `enum VRC.SDKBase.VRC_Pickup.PickupOrientation`
+
 | Name | Summary |
 | --- | --- |
 | Any | Any orientation |
@@ -382,7 +397,10 @@ This component will automatically sync the Transform (position, rotation scale) 
 | Gun | Gun orientation |
 
 ### PickupHand
+`enum VRC.SDK3.Components.VRCPickup.PickupHand`
+
 `enum VRC.SDKBase.VRC_Pickup.PickupHand`
+
 | Name | Summary |
 | --- | --- |
 | None | No hand |
