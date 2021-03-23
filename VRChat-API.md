@@ -117,8 +117,8 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | --- | --- | --- |
 | void | SendCustomEvent(string eventName) | Runs a public method on the behaviour |
 | void | SendCustomNetworkEvent([NetworkEventTarget](#networkeventtarget) target, string eventName) | Runs a public method over the network |
-| void | SendCustomEventDelayed(string eventName, float delaySeconds, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a time delay |
-| void | SendCustomEventDelayed(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Runs a public method on the behaviour with a frame delay |
+| void | SendCustomEventDelayedSeconds(string eventName, float delaySeconds, [EventTiming](#eventtiming) eventTiming) | Executes a custom event on the behaviour after a time delay, measured in seconds. |
+| void | SendCustomEventDelayedFrames(string eventName, int delayFrames, [EventTiming](#eventtiming) eventTiming) | Executes a custom event on the behaviour after a frame delay. |
 | object | GetProgramVariable(string symbolName) | Get a variable from the behaviour |
 | void | SetProgramVariable(string symbolName, object value) | Sets a variable on the behaviour |
 | [Type](https://docs.microsoft.com/dotnet/api/system.type) | GetProgramVariableType(string symbolName) | Retrieves the type of the specified variable from the behaviour. |
