@@ -183,6 +183,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | void | SetAvatarAudioVolumetricRadius(float radius) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
 | void | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
 | void | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
+| void | PlayHapticEventInHand([PickupHand](#pickuphand) hand, float duration, float amplitude, float frequency) | Plays haptic feedback on the player's controller for the given hand. |
 
 ### InputManager
 `class VRC.SDKBase.InputManager`
