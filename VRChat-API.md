@@ -184,6 +184,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | void | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
 | void | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
 | void | PlayHapticEventInHand([PickupHand](#pickuphand) hand, float duration, float amplitude, float frequency) | Plays haptic feedback on the player's controller for the given hand. |
+| [VRCPickup](#vrcpickup) | GetPickupInHand([PickupHand](#pickuphand) hand) | Returns the associated pickup object for the given hand. |
 
 ### InputManager
 `class VRC.SDKBase.InputManager`
