@@ -45,9 +45,9 @@
 ## Methods
 
 ### VRCInstantiate
-| Returns | Name | Summary |
-| --- | --- | --- |
-| [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) | VRCInstantiate([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) original) | Creates a local, non-synced copy of an object. See [here](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html) for more information. |
+| Static | Returns | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) | VRCInstantiate([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) original) | Creates a local, non-synced copy of an object. See [here](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html) for more information. |
 
 
 ## Classes
@@ -56,9 +56,9 @@
 `class VRC.SDKBase.Utilities`
 
 #### Methods
-| Returns | Name | Summary |
-| --- | --- | --- |
-| bool | IsValid(object obj) | Returns true is the specified object is valid and not a null reference, otherwise false.  This is typically used to check [VRCPlayerApi](#vrcplayerapi) objects after a player has left the instance, or [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) objects that have been destroyed. |
+| Static | Returns | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | bool | IsValid(object obj) | Returns true is the specified object is valid and not a null reference, otherwise false.  This is typically used to check [VRCPlayerApi](#vrcplayerapi) objects after a player has left the instance, or [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) objects that have been destroyed. |
 
 ### VRCStation
 `class VRC.SDK3.Components.VRCStation` / `class VRC.SDKBase.VRCStation`
@@ -81,29 +81,29 @@
 | void | ExitStation([VRCPlayerApi](#vrcplayerapi) player) | Exits the station |
 
 ### Networking
-`class VRC.SDKBase.Networking`
+`static class VRC.SDKBase.Networking`
 
 #### Properties
-| Type | Name | Summary |
-| --- | --- | --- |
-| bool | isMaster | Returns if the local player is the instance master |
-| [VRCPlayerApi](#vrcplayerapi) | LocalPlayer | Returns the current player |
-| bool | IsNetworkSettled | Returns true if the network is ready |
+| Static | Type | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | bool | isMaster | Returns if the local player is the instance master |
+| ✔️ | [VRCPlayerApi](#vrcplayerapi) | LocalPlayer | Returns the current player |
+| ✔️ | bool | IsNetworkSettled | Returns true if the network is ready |
 
 #### Methods
-| Returns | Name | Summary |
-| --- | --- | --- |
-| bool | IsOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the given player is the owner over the object |
-| bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the local player is the owner of the object |
-|  [VRCPlayerApi](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the over of the given object |
-| void | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
-| bool | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
-| void | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
-| string | GetUniqueName([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | |
-| [DateTime](https://docs.microsoft.com/dotnet/api/system.datetime) | GetNetworkDateTime() | |
-| double | GetServerTimeInSeconds() | Returns the current server time in seconds. |
-| int | GetServerTimeInMilliseconds() | Returns the current server time in milliseconds. |
-| double | CalculateServerDeltaTime(double timeInSeconds, double previousTimeInSeconds) | Calculates the difference between two server time stamps as returned by `GetServerTimeInSeconds()`. |
+| Static | Returns | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | bool | IsOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the given player is the owner over the object |
+| ✔️ | bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the local player is the owner of the object |
+| ✔️ | [VRCPlayerApi](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the over of the given object |
+| ✔️ | void | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
+| ✔️ | bool | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
+| ✔️ | void | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
+| ✔️ | string | GetUniqueName([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | |
+| ✔️ | [DateTime](https://docs.microsoft.com/dotnet/api/system.datetime) | GetNetworkDateTime() | |
+| ✔️ | double | GetServerTimeInSeconds() | Returns the current server time in seconds. |
+| ✔️ | int | GetServerTimeInMilliseconds() | Returns the current server time in milliseconds. |
+| ✔️ | double | CalculateServerDeltaTime(double timeInSeconds, double previousTimeInSeconds) | Calculates the difference between two server time stamps as returned by `GetServerTimeInSeconds()`. |
 
 ### TrackingData
 `struct VRC.SDKBase.VRCPlayerApi.TrackingData`
@@ -147,55 +147,55 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | int | playerId | Returns the players instance id |
 
 #### Methods
-| Returns | Name | Summary |
-| --- | --- | --- |
-| bool | IsPlayerGrounded() | Returns if the player is on the ground or not |
-| int | GetPlayerId([VRCPlayerApi](#vrcplayerapi) player) | Returns the players instance id |
-| [VRCPlayerApi](#vrcplayerapi) | GetPlayerById(int playerId) | Returns the player with the given id |
-| int | GetPlayerCount() | Returns the player count for the instance |
-| [VRCPlayerApi[]](#vrcplayerapi) | GetPlayers([VRCPlayerApi[]](#vrcplayerapi) players) | Populates and returns an array with the current players in the instance. The array parameter must be preallocated with at least `VRCPlayerApi.GetPlayerCount` elements. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
-| bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
-| [TrackingData](#trackingdata) | GetTrackingData([TrackingDataType](#trackingdatatype) tt) | Returns the tracking data for the specified type |
-| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return position data for the given bone |
-| [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return rotation data for the given bone |
-| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot) | Teleports the player to the position with rotation |
-| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation) | Teleports the player to the position, rotation, and the spawn orientation |
-| void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation, bool lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
-| void | EnablePickup(bool enable) | Set if the player can use pickups or not (*Need Testing*) |
-| void | SetPlayerTag(string tagName, string tagValue) | Assigns a value to the tag for the player.  Returns null if the tag has not been assigned.  Note that player tags are not synchronized to remote clients. |
-| string | GetPlayerTag(string tagName) | Returns the value of the given tag for the player. Assign a value of null to clear the tag. |
-| void | ClearPlayerTags() | Clears the tags on the given player |
-| void | SetRunSpeed(float speed) | Sets the player run speed |
-| void | SetWalkSpeed(float speed) | Sets the players walk speed |
-| void | SetJumpImpulse(float impulse) | Sets players jump impulse |
-| void | SetGravityStrength(float strength) | Sets the players gravity |
-| void | SetStrafeSpeed(float speed) | Sets the player's strafe speed.  The default strafe speed is 2.0f. |
-| float | GetRunSpeed() | Returns the current run speed value |
-| float | GetWalkSpeed() | Returns the current walk speed value |
-| float | GetJumpImpulse() | Returns the current jump impulse value |
-| float | GetGravityStrength() | Returns the current gravity value |
-| float | GetStrafeSpeed() | Returns the player's current strafe speed. |
-| bool | IsUserInVR() | Returns if the current user is in VR |
-| void | UseLegacyLocomotion() | Sets the locomotion to the old system |
-| void | Immobilize(bool immobile) | Prevents user from moving |
-| void | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
-| void | SetVelocity([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) velocity) | Sets the players velocity |
-| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetVelocity() | Returns the player velocity |
-| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetPosition() | Returns the player position |
-| [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetRotation() | Returns the player rotation |
-| void | SetVoiceGain(float gain) | Add boost to the Player's voice in decibels, range 0-24 |
-| void | SetVoiceDistanceNear(float near) | The near radius, in meters, where volume begins to fall off. It is strongly recommended to leave the Near value at zero for realism and effective spatialization for user voices. In Meters, Range 0 - 1,000,000 |
-| void | SetVoiceDistanceFar(float far) | This sets the end of the range for hearing the user's voice. Default is 25 meters. You can lower this to make another player's voice not travel as far, all the way to 0 to effectively 'mute' the player. In Meters, Range is 0 - 1,000,000 |
-| void | SetVoiceVolumetricRadius(float radius) | A player's voice is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. Keep this at zero unless you know what you're doing. In Meters, Range is 0 -1,000. Default 0 |
-| void | SetVoiceLowpass(bool enabled) | When a voice is some distance off, it is passed through a low-pass filter to help with understanding noisy worlds. You can disable this if you want to skip this filter. For example, if you intend for a player to use their voice channel to play a high-quality DJ mix, turning this filter off is advisable. |
-| void | SetAvatarAudioGain(float gain) | Set the Maximum Gain allowed on Avatar Audio. Default is 10. In Decibels, Range 0-10 |
-| void | SetAvatarAudioNearRadius(float distance) | This sets the maximum start of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's minDistance, and the smaller value is used. |
-| void | SetAvatarAudioFarRadius(float distance) | This sets the maximum end of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's maxDistance, and the smaller value is used. |
-| void | SetAvatarAudioVolumetricRadius(float radius) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
-| void | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
-| void | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
-| void | PlayHapticEventInHand([PickupHand](#pickuphand) hand, float duration, float amplitude, float frequency) | Plays haptic feedback on the player's controller for the given hand. |
-| [VRCPickup](#vrcpickup) | GetPickupInHand([PickupHand](#pickuphand) hand) | Returns the associated pickup object for the given hand. |
+| Static | Returns | Name | Summary |
+| :---: | --- | --- | --- |
+| | bool | IsPlayerGrounded() | Returns if the player is on the ground or not |
+| ✔️ | int | GetPlayerId([VRCPlayerApi](#vrcplayerapi) player) | Returns the players instance id |
+| ✔️ | [VRCPlayerApi](#vrcplayerapi) | GetPlayerById(int playerId) | Returns the player with the given id |
+| ✔️ | int | GetPlayerCount() | Returns the player count for the instance |
+| ✔️ | [VRCPlayerApi[]](#vrcplayerapi) | GetPlayers([VRCPlayerApi[]](#vrcplayerapi) players) | Populates and returns an array with the current players in the instance. The array parameter must be preallocated with at least `VRCPlayerApi.GetPlayerCount` elements. See [example](https://github.com/MerlinVR/UdonSharp/wiki/examples#get-players) |
+| | bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Shows if the player is the owner of a gameObject with a UdonBehaviour on it |
+| | [TrackingData](#trackingdata) | GetTrackingData([TrackingDataType](#trackingdatatype) tt) | Returns the tracking data for the specified type |
+| | [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetBonePosition([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return position data for the given bone |
+| | [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetBoneRotation([HumanBodyBones](https://docs.unity3d.com/ScriptReference/HumanBodyBones.html) bone) | Return rotation data for the given bone |
+| | void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot) | Teleports the player to the position with rotation |
+| | void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation) | Teleports the player to the position, rotation, and the spawn orientation |
+| | void | TeleportTo([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) teleportPos, [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) teleportRot, [SpawnOrientation](#spawnorientation) teleportOrientation, bool lerpOnRemote) | Teleports the player to the position, rotation, the spawn orientation, and if you want to lerp on remote |
+| | void | EnablePickup(bool enable) | Set if the player can use pickups or not (*Need Testing*) |
+| | void | SetPlayerTag(string tagName, string tagValue) | Assigns a value to the tag for the player.  Returns null if the tag has not been assigned.  Note that player tags are not synchronized to remote clients. |
+| | string | GetPlayerTag(string tagName) | Returns the value of the given tag for the player. Assign a value of null to clear the tag. |
+| | void | ClearPlayerTags() | Clears the tags on the given player |
+| | void | SetRunSpeed(float speed) | Sets the player run speed |
+| | void | SetWalkSpeed(float speed) | Sets the players walk speed |
+| | void | SetJumpImpulse(float impulse) | Sets players jump impulse |
+| | void | SetGravityStrength(float strength) | Sets the players gravity |
+| | void | SetStrafeSpeed(float speed) | Sets the player's strafe speed.  The default strafe speed is 2.0f. |
+| | float | GetRunSpeed() | Returns the current run speed value |
+| | float | GetWalkSpeed() | Returns the current walk speed value |
+| | float | GetJumpImpulse() | Returns the current jump impulse value |
+| | float | GetGravityStrength() | Returns the current gravity value |
+| | float | GetStrafeSpeed() | Returns the player's current strafe speed. |
+| | bool | IsUserInVR() | Returns if the current user is in VR |
+| | void | UseLegacyLocomotion() | Sets the locomotion to the old system |
+| | void | Immobilize(bool immobile) | Prevents user from moving |
+| | void | UseAttachedStation() | Sits the players down on the station (Requires VRC_Station on the same gameObject) |
+| | void | SetVelocity([Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) velocity) | Sets the players velocity |
+| | [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetVelocity() | Returns the player velocity |
+| | [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) | GetPosition() | Returns the player position |
+| | [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html) | GetRotation() | Returns the player rotation |
+| | void | SetVoiceGain(float gain) | Add boost to the Player's voice in decibels, range 0-24 |
+| | void | SetVoiceDistanceNear(float near) | The near radius, in meters, where volume begins to fall off. It is strongly recommended to leave the Near value at zero for realism and effective spatialization for user voices. In Meters, Range 0 - 1,000,000 |
+| | void | SetVoiceDistanceFar(float far) | This sets the end of the range for hearing the user's voice. Default is 25 meters. You can lower this to make another player's voice not travel as far, all the way to 0 to effectively 'mute' the player. In Meters, Range is 0 - 1,000,000 |
+| | void | SetVoiceVolumetricRadius(float radius) | A player's voice is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. Keep this at zero unless you know what you're doing. In Meters, Range is 0 -1,000. Default 0 |
+| | void | SetVoiceLowpass(bool enabled) | When a voice is some distance off, it is passed through a low-pass filter to help with understanding noisy worlds. You can disable this if you want to skip this filter. For example, if you intend for a player to use their voice channel to play a high-quality DJ mix, turning this filter off is advisable. |
+| | void | SetAvatarAudioGain(float gain) | Set the Maximum Gain allowed on Avatar Audio. Default is 10. In Decibels, Range 0-10 |
+| | void | SetAvatarAudioNearRadius(float distance) | This sets the maximum start of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's minDistance, and the smaller value is used. |
+| | void | SetAvatarAudioFarRadius(float distance) | This sets the maximum end of the range for hearing the avatar's audio. Default is 40 meters. You can lower this to make another player's avatar not travel as far, all the way to 0 to effectively 'mute' the player. Note that this is compared to the audio source's maxDistance, and the smaller value is used. |
+| | void | SetAvatarAudioVolumetricRadius(float radius) | An avatar's audio source is normally simulated to be a point source, however changing this value allows the source to appear to come from a larger area. This should be used carefully, and is mainly for distant audio sources that need to sound "large" as you move past them. Default is 40 |
+| | void | SetAvatarAudioForceSpatial(bool force) | If this is on, then Spatialization is enabled for avatar audio sources, and the spatialBlend is set to 1. Enabling this prevents avatars from using 2D audio. |
+| | void | SetAvatarAudioCustomCurve(bool allow) | This sets whether avatar audio sources can use a pre-configured custom curve.  |
+| | void | PlayHapticEventInHand([PickupHand](#pickuphand) hand, float duration, float amplitude, float frequency) | Plays haptic feedback on the player's controller for the given hand. |
+| | [VRCPickup](#vrcpickup) | GetPickupInHand([PickupHand](#pickuphand) hand) | Returns the associated pickup object for the given hand. |
 
 ### InputManager
 `class VRC.SDKBase.InputManager`
