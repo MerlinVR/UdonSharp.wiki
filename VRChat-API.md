@@ -232,9 +232,9 @@ Provides contextual data for an input event.
 | VRCUrl(string url) | Constructor that takes a URL as input. |
 
 #### Properties
-| Type | Name | Summary |
-| --- | --- | --- |
-| [VRCUrl](#vrcurl) | Empty | An empty URL. |
+| Static | Type | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | [VRCUrl](#vrcurl) | Empty | An empty URL. |
 
 #### Methods
 | Returns | Name | Summary |
