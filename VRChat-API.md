@@ -3,6 +3,9 @@
 <Text/Code>
 -->
 ## API
+### Methods
+* [VRCInstantiate](#vrcinstantiate)
+
 ### Classes
 * [Utilities](#utilities)
 * [VRCStation](#vrcstation)
@@ -38,6 +41,14 @@
 * [Synced Variables](#synced-variables)
 
 ---
+
+## Methods
+
+### VRCInstantiate
+| Returns | Name | Summary |
+| --- | --- | --- |
+| [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) | VRCInstantiate([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) original) | Creates a copy of an object. See [here](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html) for more information. |
+
 
 ## Classes
 
