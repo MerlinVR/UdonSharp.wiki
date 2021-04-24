@@ -13,6 +13,7 @@
 * [TrackingData](#trackingdata)
 * [UdonBehaviour](#udonbehaviour)
 * [VRCPlayerApi](#vrcplayerapi)
+* [InputManager](#inputmanager)
 * [UdonInputEventArgs](#udoninputeventargs)
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
@@ -198,15 +199,15 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | | [VRCPickup](#vrcpickup) | GetPickupInHand([PickupHand](#pickuphand) hand) | Returns the associated pickup object for the given hand. |
 
 ### InputManager
-`class VRC.SDKBase.InputManager`
+`static class VRC.SDKBase.InputManager`
 
 #### Methods
-| Returns | Name | Summary |
-| --- | --- | --- |
-| bool | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
-| [VRCInputMethod](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
-| void | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
-| void | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
+| Static | Returns | Name | Summary |
+| :---: | --- | --- | --- |
+| ✔️ | bool | IsUsingHandController() | Returns whether or not the user is using a hand controller. |
+| ✔️ | [VRCInputMethod](#vrcinputmethod) | GetLastUsedInputMethod() | Returns the last input method used, or [`VRCInputMethod.Count`](#vrcinputmethod) if no input method was found. |
+| ✔️ | void | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
+| ✔️ | void | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
 
 ### UdonInputEventArgs
 `struct VRC.Udon.Common.UdonInputEventArgs`
