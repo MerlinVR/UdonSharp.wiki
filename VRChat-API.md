@@ -53,7 +53,7 @@
 ## Classes
 
 ### Utilities
-`class VRC.SDKBase.Utilities`
+`static class VRC.SDKBase.Utilities`
 
 #### Methods
 | Static | Returns | Name | Summary |
