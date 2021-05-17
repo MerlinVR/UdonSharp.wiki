@@ -55,7 +55,7 @@ Returns | Name | |
 |`void`|OnVideoStart()|When a video is playing for the first time? |
 |`void`|OnVideoReady()|When the video player has loaded the url|
 |`void`|OnPreSerialization()|Fired before sending network data|
-|`void`|OnPostSerialization()|Fired after sending network data|
+|`void`|OnPostSerialization(VRC.Udon.Common.SerializationResult result)|Fired after sending network data and provides data on whether the serialization attempt succeeded and how many bytes were serialized.|
 |`void`|OnDeserialization()|Fired when network data is received|
 |`void`|OnPlayerTriggerEnter(VRCPlayerApi player)|Player enters a trigger|
 |`void`|OnPlayerTriggerStay(VRCPlayerApi player)|Player stays in a trigger|
