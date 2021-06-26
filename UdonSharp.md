@@ -17,6 +17,19 @@ All supported attributes in UdonSharp
 
 *See [Synced Variables](https://github.com/Merlin-san/UdonSharp/wiki/vrchat-api#synced-variables) for variables that can be synced.*
 
+### Example
+```cs
+public class Example : UdonSharpBehaviour 
+{
+    [UdonSynced]
+    public bool synchronizedBoolean;
+
+    [UdonSynced(UdonSyncMode.Linear)]
+    // This float will be linearly interpolated
+    public float synchronizedFloat;
+}
+```
+
 ### UdonSyncMode
 `UdonSharp.UdonSyncMode`
 
@@ -32,6 +45,14 @@ All supported attributes in UdonSharp
 
 Enforces a chosen sync mode and performs additional validation on synced variables where appropriate.
 
+### Example
+```cs
+[UdonBehaviourSyncMode(BehaviourSyncMode.Manual)]
+public class Example : UdonSharpBehaviour 
+{ 
+}
+```
+
 ### BehaviourSyncMode
 `UdonSharp.BehaviourSyncMode`
 
@@ -44,3 +65,11 @@ Enforces a chosen sync mode and performs additional validation on synced variabl
 ## DefaultExecutionOrder
 
 Specifies the order that Update, LateUpdate, and FixedUpdate happen in relative to other UdonSharpBehaviours with an int. All behaviours are at 0 by default, the lower the int, the earlier their update happens. The int can be negative.
+
+### Example
+```cs
+[DefaultExecutionOrder(0)]
+public class Example : UdonSharpBehaviour 
+{ 
+}
+```
