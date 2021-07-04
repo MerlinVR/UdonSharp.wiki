@@ -96,7 +96,7 @@
 | :---: | --- | --- | --- |
 | ✔️ | bool | IsOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the given player is the owner over the object |
 | ✔️ | bool | IsOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the local player is the owner of the object |
-| ✔️ | [VRCPlayerApi](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the over of the given object |
+| ✔️ | [VRCPlayerApi](#vrcplayerapi) | GetOwner([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns the owner of the given object |
 | ✔️ | void | SetOwner([VRCPlayerApi](#vrcplayerapi) player, [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Sets the provided player as the owner of the object |
 | ✔️ | bool | IsObjectReady([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Returns if the object is ready |
 | ✔️ | void | Destroy([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj) | Destroys the given object |
