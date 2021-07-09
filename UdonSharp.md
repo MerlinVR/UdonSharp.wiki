@@ -105,7 +105,6 @@ public GameObject toggleObject;
 [UdonSynced, FieldChangeCallback(nameof(ObjectToggled))]
 bool syncedToggle;
 
-// On a continuous synced object, all you need to do is call TakeOwnership and then set ObjectToggled = true/false
 public bool ObjectToggled
 {
     set
