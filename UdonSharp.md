@@ -10,6 +10,7 @@ All supported attributes in UdonSharp
 |[SerializeField](https://docs.unity3d.com/ScriptReference/SerializeField.html)|[Space](https://docs.unity3d.com/ScriptReference/SpaceAttribute.html)|[Tooltip](https://docs.unity3d.com/ScriptReference/TooltipAttribute.html)|
 |[ColorUsage](https://docs.unity3d.com/ScriptReference/ColorUsageAttribute.html)|[GradientUsage](https://docs.unity3d.com/ScriptReference/GradientUsageAttribute.html)|[TextArea](https://docs.unity3d.com/ScriptReference/TextAreaAttribute.html)|
 |[UdonSynced](#udonsynced)|[DefaultExecutionOrder](#defaultexecutionorder)|[UdonBehaviourSyncMode](#udonbehavioursyncmode)|
+|[RecursiveMethod](#recursivemethod)|[FieldChangeCallback](#fieldchangecallback)|
 
 
 ## UdonSynced
@@ -61,6 +62,7 @@ public class Example : UdonSharpBehaviour
 | Any | Nothing is enforced and the behaviours can be set to either sync type by the user. This is the default when no attribute is specified. |
 | Continuous | Synced variables will be updated automatically at a very frequent rate, but may not always reliably update to save bandwidth. |
 | Manual | Synced variables are updated manually by the user less frequently, but ensures that updates are reliable when requested. |
+| NoVariableSync | Enforces that there are no synced variables on the behaviour, hides the sync mode selection dropdown, and allows you to use the behaviours on GameObjects that use either Manual or Continuous sync. |
 
 ## DefaultExecutionOrder
 
@@ -71,5 +73,46 @@ Specifies the order that Update, LateUpdate, and FixedUpdate happen in relative 
 [DefaultExecutionOrder(0)]
 public class Example : UdonSharpBehaviour 
 { 
+}
+```
+
+## RecursiveMethod
+`[RecursiveMethod]`
+
+Marks a method as callable recursively. This means the marked method can safely call itself on the same behaviour without issues. This does have a performance overhead, so only use it on methods that you know may be called recursively.
+
+### Example
+```cs
+[RecursiveMethod]
+int Factorial(int input)
+{
+    if (input == 1)
+        return 1;
+
+    return input * Factorial(input - 1);
+}
+```
+
+## FieldChangeCallback
+`[FieldChangeCallback(string)]`
+
+This is an attribute that you may put on a field in order to receive Udon variable change events. This attribute takes a string parameter that points to a property name on the behaviour. When this attribute is set on a field, any modification to the field via network sync or SetProgramVariable will call the target property's setter instead of setting the field. The property is usually expected to set the field in this case.
+
+### Example
+```cs
+public GameObject toggleObject; 
+
+[UdonSynced, FieldChangeCallback(nameof(ObjectToggled))]
+bool syncedToggle;
+
+// On a continuous synced object, all you need to do is call TakeOwnership and then set ObjectToggled = true/false
+public bool ObjectToggled
+{
+    set
+    {
+        syncedToggle = value;
+        toggleObject.SetActive(value);
+    }
+    get => syncedToggle;
 }
 ```
