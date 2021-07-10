@@ -328,7 +328,7 @@ A component used to display an avatar in a world, and allows users to switch to 
 ### VRCPickup
 `class VRC.SDK3.Components.VRCPickup` / `class VRC.SDKBase.VRC_Pickup`
 
-A component used to display an avatar in a world, and allows users to switch to the associated avatar.
+A component used to allow objects to be picked up and held.
 
 #### Properties
 | Type | Name | Summary |
