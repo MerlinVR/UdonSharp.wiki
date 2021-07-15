@@ -110,24 +110,24 @@ public class ExampleOfFieldChangeCallback: UdonSharpBehaviour
 {
     public GameObject toggleObject;
 
-    [UdonSynced, FieldChangeCallback(nameof(ObjectToggled))]
-    private bool syncedToggle;
+    [UdonSynced, FieldChangeCallback(nameof(SyncedToggle))]
+    private bool _syncedToggle;
 
-    public bool ObjectToggled
+    public bool SyncedToggle
     {
         set
         {
             Debug.Log("toggling the object...");
-            syncedToggle = value;
+            _syncedToggle = value;
             toggleObject.SetActive(value);
         }
-        get => syncedToggle;
+        get => _syncedToggle;
     }
 
     public override void Interact()
     {
         Networking.SetOwner(Networking.LocalPlayer, gameObject);
-        ObjectToggled = !ObjectToggled;
+        SyncedToggle = !SyncedToggle;
         RequestSerialization();
     }
 }
