@@ -100,18 +100,37 @@ This is an attribute that you may put on a field in order to receive Udon variab
 
 ### Example
 ```cs
-public GameObject toggleObject; 
+using UdonSharp;
+using UnityEngine;
+using VRC.SDKBase;
+using VRC.Udon;
 
-[UdonSynced, FieldChangeCallback(nameof(ObjectToggled))]
-bool syncedToggle;
-
-public bool ObjectToggled
+[UdonBehaviourSyncMode(BehaviourSyncMode.Manual)]
+public class ExampleOfFieldChangeCallback: UdonSharpBehaviour
 {
-    set
+    public GameObject toggleObject;
+
+    [UdonSynced, FieldChangeCallback(nameof(ObjectToggled))]
+    private bool syncedToggle;
+
+    public bool ObjectToggled
     {
-        syncedToggle = value;
-        toggleObject.SetActive(value);
+        set
+        {
+            Debug.Log("toggling the object...");
+            syncedToggle = value;
+            toggleObject.SetActive(value);
+        }
+        get => syncedToggle;
     }
-    get => syncedToggle;
+
+    public override void Interact()
+    {
+        Networking.SetOwner(Networking.LocalPlayer, gameObject);
+        ObjectToggled = !ObjectToggled;
+        RequestSerialization();
+    }
 }
 ```
+
+Note that in the above example, the Interact performs ```ObjectToggled = !ObjectToggled;``` rather than ```syncedToggle != syncedToggle```. The latter won't work. FieldChangeCallback only will cause ObjectToggled's setter to fire when either SetProgramVariable or a network sync updates the value of syncedToggle, not a direct setting of the variable from inside the same UdonBehaviour.
