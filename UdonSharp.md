@@ -133,4 +133,4 @@ public class ExampleOfFieldChangeCallback: UdonSharpBehaviour
 }
 ```
 
-Note that in the above example, the Interact performs ```ObjectToggled = !ObjectToggled;``` rather than ```syncedToggle != syncedToggle```. The latter won't work. FieldChangeCallback only will cause ObjectToggled's setter to fire when either SetProgramVariable or a network sync updates the value of syncedToggle, not a direct setting of the variable from inside the same UdonBehaviour.
+Note that in the above example, the Interact performs ```ObjectToggled = !ObjectToggled;``` rather than ```syncedToggle != syncedToggle```. The latter won't work. FieldChangeCallback only will cause ObjectToggled's setter to fire when either SetProgramVariable or a network sync updates the value of syncedToggle. It will not fire when the variable is set directly from inside the same UdonBehaviour.
