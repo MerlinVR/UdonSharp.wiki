@@ -32,11 +32,6 @@ CyanEmu is a VRChat client emulator that enables you to test and debug your Udon
 
 https://github.com/CyanLaser/CyanEmu
 
-### GoToFinal's Udon utilities
-Unity tool for easier testing of udon, you can spawn players in unity play mode. Also allows for quick upload of world and launching multiple predefined vrchat profiles to that world with 1 button.
-
-https://github.com/GotoFinal/GotoUdon
-
 ### Phasedragon's Input table
 
 This lists all of the inputs that VRChat currently binds and how they work with each VR controller. Inputs that return true or false can be read using `Input.GetButton()` with the listed name for the input. Inputs that return somewhere in the range -1 to 1 or 0 to 1 can be read using `Input.GetAxis()` or `Input.GetAxisRaw()`
