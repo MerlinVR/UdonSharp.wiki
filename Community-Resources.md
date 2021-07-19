@@ -28,7 +28,7 @@ This is a web tool that lets you search what functions are available to Udon
 https://7colou.red/UdonExternSearch/
 
 ### CyanEmu
-CyanEmu is a VRChat client emulator that enables you to test your Udon (and SDK2) VRChat worlds directly in Unity. It comes with a desktop player controller that can use interacts, grab pickups, sit in chairs, respawn, etc.
+CyanEmu is a VRChat client emulator that enables you to test and debug your Udon (and SDK2) VRChat worlds directly in Unity. It comes with a desktop player controller that can use interacts, grab pickups, sit in chairs, respawn, etc.
 
 https://github.com/CyanLaser/CyanEmu
 
