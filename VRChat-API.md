@@ -124,6 +124,11 @@ Currently *does not* support `GetComponent<T>()`
 UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 ```
 
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| bool | DisableInteractive | Determines whether an object with an Interact event should accept pointer raycasts and show an interactable outline and tooltips. |
+
 #### Methods
 | Returns | Name | Summary |
 | --- | --- | --- |
