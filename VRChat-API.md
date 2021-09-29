@@ -60,7 +60,7 @@
 | Static | Returns | Name | Summary |
 | :---: | --- | --- | --- |
 | ✔️ | bool | IsValid(object obj) | Returns true is the specified object is valid and not a null reference, otherwise false.  This is typically used to check [VRCPlayerApi](#vrcplayerapi) objects after a player has left the instance, or [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) objects that have been destroyed. |
-| ✔️ | void | ShuffleArray<T>(T[] array) | Randomly shuffles each element in the array. |
+| ✔️ | void | ShuffleArray(int[] array) | Randomly shuffles each element in the array. |
 
 ### VRCStation
 `class VRC.SDK3.Components.VRCStation` / `class VRC.SDKBase.VRCStation`
