@@ -219,7 +219,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 ### SerializationResult
 `class VRC.Udon.Common`
 
-The results returned by the [OnPostSerialization] event.
+The results returned by the OnPostSerialization event.
 
 #### Constructor
 | Name | Summary |
