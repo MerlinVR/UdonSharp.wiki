@@ -14,6 +14,7 @@
 * [UdonBehaviour](#udonbehaviour)
 * [VRCPlayerApi](#vrcplayerapi)
 * [InputManager](#inputmanager)
+* [SerializationResult](#inputmanager)
 * [UdonInputEventArgs](#udoninputeventargs)
 * [VRCUrl](#vrcurl)
 * [VRCUrlInputField](#vrcurlinputfield)
@@ -215,6 +216,22 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | ✔️ | void | EnableObjectHighlight([GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html) obj, bool enable) | Enables or disables object highlighting for the specified object. |
 | ✔️ | void | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
 
+### SerializationResult
+`class VRC.Udon.Common`
+
+The results returned by the [OnPostSerialization] event.
+
+#### Constructor
+| Name | Summary |
+| --- | --- |
+| SerializationResult(bool success, int byteCount) | Constructor.  Note that this can only be called at editor time. |
+
+#### Properties
+| Type | Name | Summary |
+| --- | --- | --- |
+| bool | success | Whether the serialization attempt was successful. |
+| int | byteCount | The number of bytes that were serialized. |
+
 ### UdonInputEventArgs
 `struct VRC.Udon.Common.UdonInputEventArgs`
 
@@ -236,7 +253,7 @@ Provides contextual data for an input event.
 #### Constructor
 | Name | Summary |
 | --- | --- |
-| VRCUrl(string url) | Constructor that takes a URL as input. |
+| VRCUrl(string url) | Constructor that takes a URL as input.  Note that this can only be called at editor time. |
 
 #### Properties
 | Static | Type | Name | Summary |
