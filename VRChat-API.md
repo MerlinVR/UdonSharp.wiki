@@ -217,7 +217,7 @@ UdonBehaviour behaviour = (UdonBehaviour)GetComponent(typeof(UdonBehaviour));
 | ✔️ | void | EnableObjectHighlight([Renderer](https://docs.unity3d.com/ScriptReference/Renderer.html) r, bool enable) | Enables or disables object highlighting for the specified renderer. |
 
 ### SerializationResult
-`class VRC.Udon.Common`
+`struct VRC.Udon.Common`
 
 The results returned by the `OnPostSerialization` event.
 
