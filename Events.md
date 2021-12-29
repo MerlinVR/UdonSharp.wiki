@@ -34,6 +34,7 @@ public override void <method>() {}
 
 Returns | Name | |
 | --- | --- | --- |
+|`void`|PostLateUpdate()|Fired near the end of the frame after IK has been calculated. Getting bone positions at this time will give you the most up to date positions so that they are not a frame behind.|
 |`void`|Interact()|Fired when a user interacts with the object<br>Will add a box collider if no collider is present.|
 |`void`|OnDrop()|Requires [VRC_Pickup](https://docs.vrchat.com/docs/vrc_pickup)|
 |`bool`|OnOwnershipRequest(VRCPlayerApi requester, VRCPlayerApi newOwner)|Fired when an UdonBehaviour is going to change owner.  Returning `true` will accept the change in ownership, and returning `false` will reject the change in ownership.|
